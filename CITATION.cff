@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the paper."
+title: "Means or quantiles? Feature representations for learning group-level disease prevalence from aggregated data (code and derived data)"
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+    affiliation: Universitas Brawijaya
+  - family-names: Jamalludin
+    given-names: Ahmad Hakiim
+    affiliation: Universiti Putra Malaysia
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: Universitas Mulawarman
+  - family-names: Dani
+    given-names: Andrea Tri Rian
+    affiliation: Universitas Mulawarman
+  - family-names: Bukhori
+    given-names: Hilmi Aziz
+    affiliation: Universitas Brawijaya
+  - family-names: Mahanani
+    given-names: Dwi Mifta
+    affiliation: Universitas Brawijaya
+version: 1.1.0
+repository-code: "https://github.com/syaifulub/cvd-quantile-prevalence"
+license: MIT

@@ -1,0 +1,5 @@
+outputs/cache/
+cardiovascular_disease_dataset_1.csv
+cardio_train.csv
+.ipynb_checkpoints/
+__pycache__/
