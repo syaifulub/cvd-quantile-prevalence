@@ -1,0 +1,3207 @@
+{
+  "config": {
+    "filter": {
+      "ap_hi": [
+        80,
+        250
+      ],
+      "ap_lo": [
+        40,
+        160
+      ],
+      "height": [
+        120,
+        220
+      ],
+      "weight": [
+        30,
+        200
+      ],
+      "hi_gt_lo": true
+    },
+    "stratum": [
+      "gender",
+      "age_bin",
+      "smoke",
+      "active",
+      "gluc"
+    ],
+    "age_bin_width": 2,
+    "n_min": 30,
+    "continuous": [
+      "age_y",
+      "height",
+      "weight",
+      "bmi",
+      "ap_hi",
+      "ap_lo"
+    ],
+    "categorical": {
+      "cholesterol": [
+        2,
+        3
+      ],
+      "alco": [
+        1
+      ]
+    },
+    "quantiles": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "kme_dim": 100,
+    "kme_seed": 0,
+    "R": 10,
+    "K_out": 5,
+    "seed0": 1001,
+    "case_weight": "none",
+    "scheme": "random",
+    "age_block_years": 6,
+    "importance_repeats": 20,
+    "n_boot": 10000
+  },
+  "flow": {
+    "raw": 70000,
+    "filtered": 68608,
+    "in_groups": 67184,
+    "groups": 177
+  },
+  "group_size": {
+    "min": 30,
+    "median": 120.0,
+    "max": 3338
+  },
+  "prevalence": {
+    "min": 0.1882,
+    "max": 0.8667,
+    "mean": 0.5331
+  },
+  "noise_floor": {
+    "RMSE_floor": 0.0505,
+    "WRMSE_floor": 0.0247,
+    "R2_max": 0.8754
+  },
+  "kme_sigma": 3.1544,
+  "best_individual_reference": "Individual GB",
+  "best_learner_for_proposed": "GP",
+  "references": {
+    "Weighted mean": {
+      "RMSE": [
+        0.1487,
+        0.0004
+      ],
+      "WRMSE": [
+        0.132,
+        0.0019
+      ],
+      "R2": [
+        -0.079,
+        0.006
+      ]
+    },
+    "Individual LR": {
+      "RMSE": [
+        0.0613,
+        0.0005
+      ],
+      "WRMSE": [
+        0.0359,
+        0.0008
+      ],
+      "R2": [
+        0.816,
+        0.003
+      ]
+    },
+    "Individual GB": {
+      "RMSE": [
+        0.0527,
+        0.001
+      ],
+      "WRMSE": [
+        0.0286,
+        0.0015
+      ],
+      "R2": [
+        0.864,
+        0.005
+      ]
+    }
+  },
+  "grid": {
+    "Stratum-only | Ridge": {
+      "RMSE": [
+        0.0723,
+        0.0009
+      ],
+      "WRMSE": [
+        0.0493,
+        0.0011
+      ],
+      "R2": [
+        0.745,
+        0.006
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | Fractional logit": {
+      "RMSE": [
+        0.0721,
+        0.0009
+      ],
+      "WRMSE": [
+        0.0499,
+        0.0011
+      ],
+      "R2": [
+        0.746,
+        0.006
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | kNN": {
+      "RMSE": [
+        0.0825,
+        0.0025
+      ],
+      "WRMSE": [
+        0.0611,
+        0.0033
+      ],
+      "R2": [
+        0.667,
+        0.02
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | GP": {
+      "RMSE": [
+        0.0657,
+        0.0012
+      ],
+      "WRMSE": [
+        0.0407,
+        0.0011
+      ],
+      "R2": [
+        0.789,
+        0.008
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | RF": {
+      "RMSE": [
+        0.07,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0389,
+        0.0022
+      ],
+      "R2": [
+        0.76,
+        0.01
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | Extra Trees": {
+      "RMSE": [
+        0.0736,
+        0.0022
+      ],
+      "WRMSE": [
+        0.043,
+        0.0031
+      ],
+      "R2": [
+        0.736,
+        0.016
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Stratum-only | GBM": {
+      "RMSE": [
+        0.0693,
+        0.0018
+      ],
+      "WRMSE": [
+        0.0373,
+        0.0026
+      ],
+      "R2": [
+        0.765,
+        0.012
+      ],
+      "rho": [
+        0.0,
+        0.0
+      ]
+    },
+    "Mean/SD | Ridge": {
+      "RMSE": [
+        0.0629,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0391,
+        0.0012
+      ],
+      "R2": [
+        0.807,
+        0.01
+      ],
+      "rho": [
+        0.388,
+        0.076
+      ]
+    },
+    "Mean/SD | Fractional logit": {
+      "RMSE": [
+        0.0627,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0392,
+        0.0012
+      ],
+      "R2": [
+        0.808,
+        0.009
+      ],
+      "rho": [
+        0.394,
+        0.072
+      ]
+    },
+    "Mean/SD | kNN": {
+      "RMSE": [
+        0.0706,
+        0.0018
+      ],
+      "WRMSE": [
+        0.0548,
+        0.0034
+      ],
+      "R2": [
+        0.757,
+        0.012
+      ],
+      "rho": [
+        0.313,
+        0.057
+      ]
+    },
+    "Mean/SD | GP": {
+      "RMSE": [
+        0.0611,
+        0.0019
+      ],
+      "WRMSE": [
+        0.0366,
+        0.0013
+      ],
+      "R2": [
+        0.818,
+        0.011
+      ],
+      "rho": [
+        0.291,
+        0.126
+      ]
+    },
+    "Mean/SD | RF": {
+      "RMSE": [
+        0.0653,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0419,
+        0.0016
+      ],
+      "R2": [
+        0.792,
+        0.01
+      ],
+      "rho": [
+        0.211,
+        0.078
+      ]
+    },
+    "Mean/SD | Extra Trees": {
+      "RMSE": [
+        0.0633,
+        0.0026
+      ],
+      "WRMSE": [
+        0.0371,
+        0.0022
+      ],
+      "R2": [
+        0.804,
+        0.016
+      ],
+      "rho": [
+        0.396,
+        0.087
+      ]
+    },
+    "Mean/SD | GBM": {
+      "RMSE": [
+        0.0659,
+        0.0021
+      ],
+      "WRMSE": [
+        0.0399,
+        0.0017
+      ],
+      "R2": [
+        0.788,
+        0.014
+      ],
+      "rho": [
+        0.159,
+        0.136
+      ]
+    },
+    "Mean/SD\u2013Categorical | Ridge": {
+      "RMSE": [
+        0.0641,
+        0.0019
+      ],
+      "WRMSE": [
+        0.0396,
+        0.0013
+      ],
+      "R2": [
+        0.799,
+        0.012
+      ],
+      "rho": [
+        0.331,
+        0.079
+      ]
+    },
+    "Mean/SD\u2013Categorical | Fractional logit": {
+      "RMSE": [
+        0.0636,
+        0.0018
+      ],
+      "WRMSE": [
+        0.0394,
+        0.0012
+      ],
+      "R2": [
+        0.802,
+        0.011
+      ],
+      "rho": [
+        0.352,
+        0.077
+      ]
+    },
+    "Mean/SD\u2013Categorical | kNN": {
+      "RMSE": [
+        0.0746,
+        0.0023
+      ],
+      "WRMSE": [
+        0.0568,
+        0.0042
+      ],
+      "R2": [
+        0.728,
+        0.017
+      ],
+      "rho": [
+        0.2,
+        0.07
+      ]
+    },
+    "Mean/SD\u2013Categorical | GP": {
+      "RMSE": [
+        0.0626,
+        0.002
+      ],
+      "WRMSE": [
+        0.0367,
+        0.0013
+      ],
+      "R2": [
+        0.809,
+        0.012
+      ],
+      "rho": [
+        0.196,
+        0.114
+      ]
+    },
+    "Mean/SD\u2013Categorical | RF": {
+      "RMSE": [
+        0.0651,
+        0.0019
+      ],
+      "WRMSE": [
+        0.041,
+        0.0014
+      ],
+      "R2": [
+        0.793,
+        0.012
+      ],
+      "rho": [
+        0.223,
+        0.093
+      ]
+    },
+    "Mean/SD\u2013Categorical | Extra Trees": {
+      "RMSE": [
+        0.0625,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0363,
+        0.0018
+      ],
+      "R2": [
+        0.809,
+        0.01
+      ],
+      "rho": [
+        0.43,
+        0.069
+      ]
+    },
+    "Mean/SD\u2013Categorical | GBM": {
+      "RMSE": [
+        0.0661,
+        0.002
+      ],
+      "WRMSE": [
+        0.0388,
+        0.0015
+      ],
+      "R2": [
+        0.786,
+        0.013
+      ],
+      "rho": [
+        0.15,
+        0.129
+      ]
+    },
+    "Moment | Ridge": {
+      "RMSE": [
+        0.0642,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0394,
+        0.0013
+      ],
+      "R2": [
+        0.799,
+        0.01
+      ],
+      "rho": [
+        0.329,
+        0.075
+      ]
+    },
+    "Moment | Fractional logit": {
+      "RMSE": [
+        0.0639,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0396,
+        0.0013
+      ],
+      "R2": [
+        0.801,
+        0.009
+      ],
+      "rho": [
+        0.341,
+        0.077
+      ]
+    },
+    "Moment | kNN": {
+      "RMSE": [
+        0.0711,
+        0.0019
+      ],
+      "WRMSE": [
+        0.0572,
+        0.0046
+      ],
+      "R2": [
+        0.753,
+        0.013
+      ],
+      "rho": [
+        0.296,
+        0.057
+      ]
+    },
+    "Moment | GP": {
+      "RMSE": [
+        0.061,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0364,
+        0.0021
+      ],
+      "R2": [
+        0.818,
+        0.01
+      ],
+      "rho": [
+        0.294,
+        0.142
+      ]
+    },
+    "Moment | RF": {
+      "RMSE": [
+        0.0665,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0422,
+        0.0012
+      ],
+      "R2": [
+        0.784,
+        0.011
+      ],
+      "rho": [
+        0.16,
+        0.098
+      ]
+    },
+    "Moment | Extra Trees": {
+      "RMSE": [
+        0.063,
+        0.0018
+      ],
+      "WRMSE": [
+        0.0369,
+        0.0016
+      ],
+      "R2": [
+        0.806,
+        0.011
+      ],
+      "rho": [
+        0.408,
+        0.056
+      ]
+    },
+    "Moment | GBM": {
+      "RMSE": [
+        0.0639,
+        0.0023
+      ],
+      "WRMSE": [
+        0.0394,
+        0.0017
+      ],
+      "R2": [
+        0.8,
+        0.015
+      ],
+      "rho": [
+        0.258,
+        0.144
+      ]
+    },
+    "Moment\u2013Categorical | Ridge": {
+      "RMSE": [
+        0.0656,
+        0.0019
+      ],
+      "WRMSE": [
+        0.0398,
+        0.0014
+      ],
+      "R2": [
+        0.79,
+        0.012
+      ],
+      "rho": [
+        0.268,
+        0.077
+      ]
+    },
+    "Moment\u2013Categorical | Fractional logit": {
+      "RMSE": [
+        0.0648,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0397,
+        0.0014
+      ],
+      "R2": [
+        0.795,
+        0.011
+      ],
+      "rho": [
+        0.298,
+        0.075
+      ]
+    },
+    "Moment\u2013Categorical | kNN": {
+      "RMSE": [
+        0.0743,
+        0.0021
+      ],
+      "WRMSE": [
+        0.059,
+        0.0045
+      ],
+      "R2": [
+        0.73,
+        0.015
+      ],
+      "rho": [
+        0.21,
+        0.067
+      ]
+    },
+    "Moment\u2013Categorical | GP": {
+      "RMSE": [
+        0.0622,
+        0.0018
+      ],
+      "WRMSE": [
+        0.0363,
+        0.002
+      ],
+      "R2": [
+        0.811,
+        0.011
+      ],
+      "rho": [
+        0.218,
+        0.134
+      ]
+    },
+    "Moment\u2013Categorical | RF": {
+      "RMSE": [
+        0.0658,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0418,
+        0.0012
+      ],
+      "R2": [
+        0.788,
+        0.01
+      ],
+      "rho": [
+        0.19,
+        0.099
+      ]
+    },
+    "Moment\u2013Categorical | Extra Trees": {
+      "RMSE": [
+        0.0628,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0364,
+        0.0014
+      ],
+      "R2": [
+        0.807,
+        0.009
+      ],
+      "rho": [
+        0.414,
+        0.065
+      ]
+    },
+    "Moment\u2013Categorical | GBM": {
+      "RMSE": [
+        0.065,
+        0.0024
+      ],
+      "WRMSE": [
+        0.0393,
+        0.0017
+      ],
+      "R2": [
+        0.793,
+        0.015
+      ],
+      "rho": [
+        0.203,
+        0.133
+      ]
+    },
+    "Quantile | Ridge": {
+      "RMSE": [
+        0.0586,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0399,
+        0.0018
+      ],
+      "R2": [
+        0.832,
+        0.008
+      ],
+      "rho": [
+        0.598,
+        0.081
+      ]
+    },
+    "Quantile | Fractional logit": {
+      "RMSE": [
+        0.0579,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0399,
+        0.0017
+      ],
+      "R2": [
+        0.836,
+        0.008
+      ],
+      "rho": [
+        0.633,
+        0.086
+      ]
+    },
+    "Quantile | kNN": {
+      "RMSE": [
+        0.0654,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0538,
+        0.0027
+      ],
+      "R2": [
+        0.791,
+        0.011
+      ],
+      "rho": [
+        0.468,
+        0.083
+      ]
+    },
+    "Quantile | GP": {
+      "RMSE": [
+        0.0549,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0355,
+        0.0014
+      ],
+      "R2": [
+        0.853,
+        0.009
+      ],
+      "rho": [
+        0.772,
+        0.185
+      ]
+    },
+    "Quantile | RF": {
+      "RMSE": [
+        0.0616,
+        0.001
+      ],
+      "WRMSE": [
+        0.0415,
+        0.0022
+      ],
+      "R2": [
+        0.815,
+        0.006
+      ],
+      "rho": [
+        0.395,
+        0.098
+      ]
+    },
+    "Quantile | Extra Trees": {
+      "RMSE": [
+        0.0608,
+        0.0022
+      ],
+      "WRMSE": [
+        0.0394,
+        0.0024
+      ],
+      "R2": [
+        0.82,
+        0.013
+      ],
+      "rho": [
+        0.513,
+        0.103
+      ]
+    },
+    "Quantile | GBM": {
+      "RMSE": [
+        0.059,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0372,
+        0.0012
+      ],
+      "R2": [
+        0.83,
+        0.009
+      ],
+      "rho": [
+        0.52,
+        0.124
+      ]
+    },
+    "Quantile\u2013Categorical | Ridge": {
+      "RMSE": [
+        0.0598,
+        0.0016
+      ],
+      "WRMSE": [
+        0.04,
+        0.0017
+      ],
+      "R2": [
+        0.826,
+        0.009
+      ],
+      "rho": [
+        0.535,
+        0.076
+      ]
+    },
+    "Quantile\u2013Categorical | Fractional logit": {
+      "RMSE": [
+        0.0585,
+        0.0017
+      ],
+      "WRMSE": [
+        0.0398,
+        0.0016
+      ],
+      "R2": [
+        0.833,
+        0.009
+      ],
+      "rho": [
+        0.6,
+        0.088
+      ]
+    },
+    "Quantile\u2013Categorical | kNN": {
+      "RMSE": [
+        0.067,
+        0.0011
+      ],
+      "WRMSE": [
+        0.0585,
+        0.0035
+      ],
+      "R2": [
+        0.781,
+        0.007
+      ],
+      "rho": [
+        0.418,
+        0.071
+      ]
+    },
+    "Quantile\u2013Categorical | GP": {
+      "RMSE": [
+        0.0548,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0358,
+        0.0013
+      ],
+      "R2": [
+        0.853,
+        0.008
+      ],
+      "rho": [
+        0.772,
+        0.188
+      ]
+    },
+    "Quantile\u2013Categorical | RF": {
+      "RMSE": [
+        0.0614,
+        0.0016
+      ],
+      "WRMSE": [
+        0.0404,
+        0.002
+      ],
+      "R2": [
+        0.816,
+        0.01
+      ],
+      "rho": [
+        0.409,
+        0.119
+      ]
+    },
+    "Quantile\u2013Categorical | Extra Trees": {
+      "RMSE": [
+        0.0608,
+        0.0021
+      ],
+      "WRMSE": [
+        0.0392,
+        0.0022
+      ],
+      "R2": [
+        0.819,
+        0.012
+      ],
+      "rho": [
+        0.509,
+        0.102
+      ]
+    },
+    "Quantile\u2013Categorical | GBM": {
+      "RMSE": [
+        0.0604,
+        0.0023
+      ],
+      "WRMSE": [
+        0.037,
+        0.0014
+      ],
+      "R2": [
+        0.822,
+        0.013
+      ],
+      "rho": [
+        0.446,
+        0.174
+      ]
+    },
+    "Kernel mean embedding | Ridge": {
+      "RMSE": [
+        0.0626,
+        0.0027
+      ],
+      "WRMSE": [
+        0.0334,
+        0.0013
+      ],
+      "R2": [
+        0.808,
+        0.016
+      ],
+      "rho": [
+        0.399,
+        0.118
+      ]
+    },
+    "Kernel mean embedding | Fractional logit": {
+      "RMSE": [
+        0.0604,
+        0.0025
+      ],
+      "WRMSE": [
+        0.0332,
+        0.0011
+      ],
+      "R2": [
+        0.822,
+        0.015
+      ],
+      "rho": [
+        0.505,
+        0.134
+      ]
+    },
+    "Kernel mean embedding | kNN": {
+      "RMSE": [
+        0.0662,
+        0.0019
+      ],
+      "WRMSE": [
+        0.0449,
+        0.0018
+      ],
+      "R2": [
+        0.786,
+        0.012
+      ],
+      "rho": [
+        0.443,
+        0.05
+      ]
+    },
+    "Kernel mean embedding | GP": {
+      "RMSE": [
+        0.0603,
+        0.0031
+      ],
+      "WRMSE": [
+        0.0326,
+        0.0012
+      ],
+      "R2": [
+        0.822,
+        0.018
+      ],
+      "rho": [
+        0.333,
+        0.144
+      ]
+    },
+    "Kernel mean embedding | RF": {
+      "RMSE": [
+        0.0663,
+        0.0017
+      ],
+      "WRMSE": [
+        0.042,
+        0.0011
+      ],
+      "R2": [
+        0.785,
+        0.011
+      ],
+      "rho": [
+        0.165,
+        0.073
+      ]
+    },
+    "Kernel mean embedding | Extra Trees": {
+      "RMSE": [
+        0.063,
+        0.0015
+      ],
+      "WRMSE": [
+        0.0388,
+        0.0017
+      ],
+      "R2": [
+        0.806,
+        0.009
+      ],
+      "rho": [
+        0.407,
+        0.065
+      ]
+    },
+    "Kernel mean embedding | GBM": {
+      "RMSE": [
+        0.0636,
+        0.0021
+      ],
+      "WRMSE": [
+        0.0396,
+        0.0022
+      ],
+      "R2": [
+        0.802,
+        0.013
+      ],
+      "rho": [
+        0.268,
+        0.101
+      ]
+    }
+  },
+  "mean_rank_of_representations": {
+    "Quantile": 1.29,
+    "Quantile\u2013Categorical": 1.86,
+    "Kernel mean embedding": 3.57,
+    "Mean/SD": 4.86,
+    "Mean/SD\u2013Categorical": 5.29,
+    "Moment": 5.43,
+    "Moment\u2013Categorical": 5.71,
+    "Stratum-only": 8.0
+  },
+  "contrasts": [
+    {
+      "Learner": "Ridge",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.05976,
+      "Comparator_mean": 0.07229,
+      "median_diff": -0.01239,
+      "CI95_low": -0.01361,
+      "CI95_high": -0.0114,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00158,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.05976,
+      "Comparator_mean": 0.06414,
+      "median_diff": -0.00414,
+      "CI95_low": -0.0052,
+      "CI95_high": -0.00366,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.16485,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.05976,
+      "Comparator_mean": 0.06562,
+      "median_diff": -0.00597,
+      "CI95_low": -0.00671,
+      "CI95_high": -0.00454,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.08781,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.05976,
+      "Comparator_mean": 0.05856,
+      "median_diff": 0.00097,
+      "CI95_low": 0.00078,
+      "CI95_high": 0.00169,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.14928,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.05976,
+      "Comparator_mean": 0.06264,
+      "median_diff": -0.00299,
+      "CI95_low": -0.00416,
+      "CI95_high": -0.0015,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.00586,
+      "p_NB": 0.45201,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.04003,
+      "Comparator_mean": 0.04927,
+      "median_diff": -0.00958,
+      "CI95_low": -0.01024,
+      "CI95_high": -0.00855,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.04003,
+      "Comparator_mean": 0.03961,
+      "median_diff": 0.00016,
+      "CI95_low": -0.00019,
+      "CI95_high": 0.00076,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.43164,
+      "p_NB": NaN,
+      "p_holm": 0.86328
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.04003,
+      "Comparator_mean": 0.03977,
+      "median_diff": 0.0002,
+      "CI95_low": -0.00088,
+      "CI95_high": 0.00096,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.76953,
+      "p_NB": NaN,
+      "p_holm": 0.86328
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.04003,
+      "Comparator_mean": 0.03993,
+      "median_diff": 7e-05,
+      "CI95_low": -5e-05,
+      "CI95_high": 0.00031,
+      "wins": 2,
+      "R": 10,
+      "p_wilcoxon": 0.16016,
+      "p_NB": NaN,
+      "p_holm": 0.48047
+    },
+    {
+      "Learner": "Ridge",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.04003,
+      "Comparator_mean": 0.03343,
+      "median_diff": 0.00639,
+      "CI95_low": 0.00537,
+      "CI95_high": 0.00789,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.05848,
+      "Comparator_mean": 0.07214,
+      "median_diff": -0.01346,
+      "CI95_low": -0.0151,
+      "CI95_high": -0.01251,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00017,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.05848,
+      "Comparator_mean": 0.06359,
+      "median_diff": -0.005,
+      "CI95_low": -0.00578,
+      "CI95_high": -0.00446,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.04451,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.05848,
+      "Comparator_mean": 0.06483,
+      "median_diff": -0.00624,
+      "CI95_low": -0.00716,
+      "CI95_high": -0.00525,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.02954,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.05848,
+      "Comparator_mean": 0.05788,
+      "median_diff": 0.00036,
+      "CI95_low": 0.00023,
+      "CI95_high": 0.00102,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.34416,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.05848,
+      "Comparator_mean": 0.06041,
+      "median_diff": -0.00209,
+      "CI95_low": -0.00314,
+      "CI95_high": -0.00094,
+      "wins": 8,
+      "R": 10,
+      "p_wilcoxon": 0.01367,
+      "p_NB": 0.54767,
+      "p_holm": 0.01367
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.03977,
+      "Comparator_mean": 0.04994,
+      "median_diff": -0.01043,
+      "CI95_low": -0.01114,
+      "CI95_high": -0.00946,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.03977,
+      "Comparator_mean": 0.03941,
+      "median_diff": 0.00022,
+      "CI95_low": -0.00035,
+      "CI95_high": 0.00079,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.55664,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.03977,
+      "Comparator_mean": 0.03971,
+      "median_diff": 0.0002,
+      "CI95_low": -0.00099,
+      "CI95_high": 0.00094,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 1.0,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.03977,
+      "Comparator_mean": 0.03987,
+      "median_diff": -5e-05,
+      "CI95_low": -0.00028,
+      "CI95_high": 0.00011,
+      "wins": 6,
+      "R": 10,
+      "p_wilcoxon": 0.375,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "Fractional logit",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.03977,
+      "Comparator_mean": 0.03319,
+      "median_diff": 0.00659,
+      "CI95_low": 0.00567,
+      "CI95_high": 0.00745,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.06703,
+      "Comparator_mean": 0.08253,
+      "median_diff": -0.01568,
+      "CI95_low": -0.01826,
+      "CI95_high": -0.01291,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00382,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.06703,
+      "Comparator_mean": 0.0746,
+      "median_diff": -0.00786,
+      "CI95_low": -0.00845,
+      "CI95_high": -0.00658,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.10694,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.06703,
+      "Comparator_mean": 0.07428,
+      "median_diff": -0.00683,
+      "CI95_low": -0.00933,
+      "CI95_high": -0.00522,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.11111,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.06703,
+      "Comparator_mean": 0.06544,
+      "median_diff": 0.00159,
+      "CI95_low": 0.00012,
+      "CI95_high": 0.00301,
+      "wins": 2,
+      "R": 10,
+      "p_wilcoxon": 0.01953,
+      "p_NB": 0.43217,
+      "p_holm": 0.03906
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.06703,
+      "Comparator_mean": 0.06617,
+      "median_diff": 0.00092,
+      "CI95_low": -0.00125,
+      "CI95_high": 0.00284,
+      "wins": 3,
+      "R": 10,
+      "p_wilcoxon": 0.32227,
+      "p_NB": 0.76017,
+      "p_holm": 0.32227
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.0585,
+      "Comparator_mean": 0.06114,
+      "median_diff": -0.00495,
+      "CI95_low": -0.00623,
+      "CI95_high": -0.00015,
+      "wins": 8,
+      "R": 10,
+      "p_wilcoxon": 0.13086,
+      "p_NB": NaN,
+      "p_holm": 0.39258
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.0585,
+      "Comparator_mean": 0.0568,
+      "median_diff": 0.00187,
+      "CI95_low": -0.00122,
+      "CI95_high": 0.00556,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.375,
+      "p_NB": NaN,
+      "p_holm": 0.75
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.0585,
+      "Comparator_mean": 0.059,
+      "median_diff": 0.00042,
+      "CI95_low": -0.0041,
+      "CI95_high": 0.00363,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.76953,
+      "p_NB": NaN,
+      "p_holm": 0.76953
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.0585,
+      "Comparator_mean": 0.05383,
+      "median_diff": 0.00473,
+      "CI95_low": 0.00309,
+      "CI95_high": 0.00653,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "kNN",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.0585,
+      "Comparator_mean": 0.04487,
+      "median_diff": 0.01371,
+      "CI95_low": 0.01071,
+      "CI95_high": 0.01607,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.05485,
+      "Comparator_mean": 0.06571,
+      "median_diff": -0.01129,
+      "CI95_low": -0.01198,
+      "CI95_high": -0.00976,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00602,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.05485,
+      "Comparator_mean": 0.06257,
+      "median_diff": -0.00847,
+      "CI95_low": -0.00942,
+      "CI95_high": -0.00592,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.02153,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.05485,
+      "Comparator_mean": 0.06219,
+      "median_diff": -0.00726,
+      "CI95_low": -0.00908,
+      "CI95_high": -0.00556,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.04744,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.05485,
+      "Comparator_mean": 0.05486,
+      "median_diff": -1e-05,
+      "CI95_low": -0.00027,
+      "CI95_high": 0.00025,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 0.92188,
+      "p_NB": 0.99716,
+      "p_holm": 0.92188
+    },
+    {
+      "Learner": "GP",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.05485,
+      "Comparator_mean": 0.0603,
+      "median_diff": -0.00564,
+      "CI95_low": -0.00694,
+      "CI95_high": -0.00361,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.10174,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.03576,
+      "Comparator_mean": 0.04065,
+      "median_diff": -0.00438,
+      "CI95_low": -0.00578,
+      "CI95_high": -0.00404,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.03576,
+      "Comparator_mean": 0.03674,
+      "median_diff": -0.00105,
+      "CI95_low": -0.002,
+      "CI95_high": 0.0002,
+      "wins": 7,
+      "R": 10,
+      "p_wilcoxon": 0.04883,
+      "p_NB": NaN,
+      "p_holm": 0.09766
+    },
+    {
+      "Learner": "GP",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.03576,
+      "Comparator_mean": 0.03627,
+      "median_diff": -0.00014,
+      "CI95_low": -0.00181,
+      "CI95_high": 0.00083,
+      "wins": 6,
+      "R": 10,
+      "p_wilcoxon": 0.69531,
+      "p_NB": NaN,
+      "p_holm": 0.69531
+    },
+    {
+      "Learner": "GP",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.03576,
+      "Comparator_mean": 0.03551,
+      "median_diff": 0.00022,
+      "CI95_low": 0.00014,
+      "CI95_high": 0.00038,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GP",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.03576,
+      "Comparator_mean": 0.03256,
+      "median_diff": 0.0029,
+      "CI95_low": 0.00246,
+      "CI95_high": 0.00381,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "RF",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.06135,
+      "Comparator_mean": 0.07003,
+      "median_diff": -0.00817,
+      "CI95_low": -0.01091,
+      "CI95_high": -0.00679,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00549,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "RF",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.06135,
+      "Comparator_mean": 0.06512,
+      "median_diff": -0.0033,
+      "CI95_low": -0.00509,
+      "CI95_high": -0.0029,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.19647,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "RF",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.06135,
+      "Comparator_mean": 0.06584,
+      "median_diff": -0.00465,
+      "CI95_low": -0.00543,
+      "CI95_high": -0.00324,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.17279,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "RF",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.06135,
+      "Comparator_mean": 0.06159,
+      "median_diff": -0.0002,
+      "CI95_low": -0.00064,
+      "CI95_high": 9e-05,
+      "wins": 7,
+      "R": 10,
+      "p_wilcoxon": 0.23242,
+      "p_NB": 0.83958,
+      "p_holm": 0.23242
+    },
+    {
+      "Learner": "RF",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.06135,
+      "Comparator_mean": 0.06629,
+      "median_diff": -0.00497,
+      "CI95_low": -0.00607,
+      "CI95_high": -0.00352,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.14343,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "RF",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.04043,
+      "Comparator_mean": 0.0389,
+      "median_diff": 0.00159,
+      "CI95_low": 0.00015,
+      "CI95_high": 0.00274,
+      "wins": 2,
+      "R": 10,
+      "p_wilcoxon": 0.04883,
+      "p_NB": NaN,
+      "p_holm": 0.11133
+    },
+    {
+      "Learner": "RF",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.04043,
+      "Comparator_mean": 0.04097,
+      "median_diff": -0.00036,
+      "CI95_low": -0.00162,
+      "CI95_high": 0.00058,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 0.49219,
+      "p_NB": NaN,
+      "p_holm": 0.49219
+    },
+    {
+      "Learner": "RF",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.04043,
+      "Comparator_mean": 0.04175,
+      "median_diff": -0.00095,
+      "CI95_low": -0.00246,
+      "CI95_high": -0.00015,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.00586,
+      "p_NB": NaN,
+      "p_holm": 0.0293
+    },
+    {
+      "Learner": "RF",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.04043,
+      "Comparator_mean": 0.04145,
+      "median_diff": -0.00135,
+      "CI95_low": -0.00175,
+      "CI95_high": -0.0001,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.00977,
+      "p_NB": NaN,
+      "p_holm": 0.03906
+    },
+    {
+      "Learner": "RF",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.04043,
+      "Comparator_mean": 0.04196,
+      "median_diff": -0.00183,
+      "CI95_low": -0.00284,
+      "CI95_high": 7e-05,
+      "wins": 8,
+      "R": 10,
+      "p_wilcoxon": 0.03711,
+      "p_NB": NaN,
+      "p_holm": 0.11133
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.06085,
+      "Comparator_mean": 0.07356,
+      "median_diff": -0.01246,
+      "CI95_low": -0.01411,
+      "CI95_high": -0.01162,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.00043,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.06085,
+      "Comparator_mean": 0.0625,
+      "median_diff": -0.00148,
+      "CI95_low": -0.00316,
+      "CI95_high": -0.00048,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.01367,
+      "p_NB": 0.45722,
+      "p_holm": 0.05469
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.06085,
+      "Comparator_mean": 0.06284,
+      "median_diff": -0.00214,
+      "CI95_low": -0.00344,
+      "CI95_high": 3e-05,
+      "wins": 7,
+      "R": 10,
+      "p_wilcoxon": 0.02734,
+      "p_NB": 0.35042,
+      "p_holm": 0.05859
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.06085,
+      "Comparator_mean": 0.06076,
+      "median_diff": 0.00022,
+      "CI95_low": -0.00037,
+      "CI95_high": 0.00048,
+      "wins": 4,
+      "R": 10,
+      "p_wilcoxon": 0.55664,
+      "p_NB": 0.89516,
+      "p_holm": 0.55664
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.06085,
+      "Comparator_mean": 0.06297,
+      "median_diff": -0.00214,
+      "CI95_low": -0.00359,
+      "CI95_high": -0.00098,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.01953,
+      "p_NB": 0.4432,
+      "p_holm": 0.05859
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.03922,
+      "Comparator_mean": 0.04298,
+      "median_diff": -0.00372,
+      "CI95_low": -0.00504,
+      "CI95_high": -0.00269,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.00391,
+      "p_NB": NaN,
+      "p_holm": 0.01172
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.03922,
+      "Comparator_mean": 0.03634,
+      "median_diff": 0.00283,
+      "CI95_low": 0.00173,
+      "CI95_high": 0.00413,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.03922,
+      "Comparator_mean": 0.0364,
+      "median_diff": 0.00302,
+      "CI95_low": 0.00132,
+      "CI95_high": 0.00404,
+      "wins": 0,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": NaN,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.03922,
+      "Comparator_mean": 0.03942,
+      "median_diff": -0.0001,
+      "CI95_low": -0.00045,
+      "CI95_high": 0.00033,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 0.69531,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "Extra Trees",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.03922,
+      "Comparator_mean": 0.03883,
+      "median_diff": 3e-05,
+      "CI95_low": -0.00085,
+      "CI95_high": 0.00191,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 0.69531,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "RMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.06039,
+      "Comparator_mean": 0.06934,
+      "median_diff": -0.00855,
+      "CI95_low": -0.01176,
+      "CI95_high": -0.00644,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.03381,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "RMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.06039,
+      "Comparator_mean": 0.06614,
+      "median_diff": -0.00581,
+      "CI95_low": -0.00672,
+      "CI95_high": -0.00471,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.09498,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "RMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.06039,
+      "Comparator_mean": 0.06503,
+      "median_diff": -0.00514,
+      "CI95_low": -0.00655,
+      "CI95_high": -0.00273,
+      "wins": 10,
+      "R": 10,
+      "p_wilcoxon": 0.00195,
+      "p_NB": 0.19855,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "RMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.06039,
+      "Comparator_mean": 0.05904,
+      "median_diff": 0.00146,
+      "CI95_low": -0.0003,
+      "CI95_high": 0.00267,
+      "wins": 3,
+      "R": 10,
+      "p_wilcoxon": 0.02734,
+      "p_NB": 0.62456,
+      "p_holm": 0.02734
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "RMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.06039,
+      "Comparator_mean": 0.06363,
+      "median_diff": -0.00286,
+      "CI95_low": -0.0056,
+      "CI95_high": -0.00067,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.00391,
+      "p_NB": 0.48416,
+      "p_holm": 0.00977
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "WRMSE",
+      "Comparator": "Stratum-only",
+      "Proposed": 0.03704,
+      "Comparator_mean": 0.03727,
+      "median_diff": 5e-05,
+      "CI95_low": -0.00224,
+      "CI95_high": 0.00197,
+      "wins": 5,
+      "R": 10,
+      "p_wilcoxon": 0.76953,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "WRMSE",
+      "Comparator": "Mean/SD\u2013Categorical",
+      "Proposed": 0.03704,
+      "Comparator_mean": 0.03878,
+      "median_diff": -0.00171,
+      "CI95_low": -0.00329,
+      "CI95_high": -0.00049,
+      "wins": 8,
+      "R": 10,
+      "p_wilcoxon": 0.03711,
+      "p_NB": NaN,
+      "p_holm": 0.11133
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "WRMSE",
+      "Comparator": "Moment\u2013Categorical",
+      "Proposed": 0.03704,
+      "Comparator_mean": 0.0393,
+      "median_diff": -0.00239,
+      "CI95_low": -0.00419,
+      "CI95_high": -0.00058,
+      "wins": 8,
+      "R": 10,
+      "p_wilcoxon": 0.00977,
+      "p_NB": NaN,
+      "p_holm": 0.04883
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "WRMSE",
+      "Comparator": "Quantile",
+      "Proposed": 0.03704,
+      "Comparator_mean": 0.03719,
+      "median_diff": -0.00031,
+      "CI95_low": -0.00074,
+      "CI95_high": 0.00038,
+      "wins": 6,
+      "R": 10,
+      "p_wilcoxon": 0.55664,
+      "p_NB": NaN,
+      "p_holm": 1.0
+    },
+    {
+      "Learner": "GBM",
+      "Metric": "WRMSE",
+      "Comparator": "Kernel mean embedding",
+      "Proposed": 0.03704,
+      "Comparator_mean": 0.03962,
+      "median_diff": -0.00225,
+      "CI95_low": -0.0047,
+      "CI95_high": -0.00075,
+      "wins": 9,
+      "R": 10,
+      "p_wilcoxon": 0.01367,
+      "p_NB": NaN,
+      "p_holm": 0.05469
+    }
+  ],
+  "friedman": {
+    "Representations | Ridge | RMSE": "<0.001",
+    "Representations | Ridge | WRMSE": "<0.001",
+    "Representations | Fractional logit | RMSE": "<0.001",
+    "Representations | Fractional logit | WRMSE": "<0.001",
+    "Representations | kNN | RMSE": "<0.001",
+    "Representations | kNN | WRMSE": "<0.001",
+    "Representations | GP | RMSE": "<0.001",
+    "Representations | GP | WRMSE": "<0.001",
+    "Representations | RF | RMSE": "<0.001",
+    "Representations | RF | WRMSE": "<0.001",
+    "Representations | Extra Trees | RMSE": "<0.001",
+    "Representations | Extra Trees | WRMSE": "<0.001",
+    "Representations | GBM | RMSE": "<0.001",
+    "Representations | GBM | WRMSE": "0.002",
+    "Learners | Quantile\u2013Categorical | RMSE": "<0.001",
+    "Learners | Quantile\u2013Categorical | WRMSE": "<0.001"
+  },
+  "shap": {
+    "block_mean_abs": {
+      "GP": {
+        "ap_hi": 0.0495,
+        "age_y": 0.03671,
+        "active": 0.01882,
+        "age_bin": 0.01434,
+        "alco": 0.01268,
+        "gluc": 0.01094,
+        "ap_lo": 0.00897,
+        "bmi": 0.00777,
+        "smoke": 0.00632,
+        "weight": 0.00629,
+        "cholesterol": 0.00492,
+        "height": 0.00333,
+        "gender": 0.00328
+      },
+      "RF": {
+        "ap_hi": 0.0457,
+        "age_y": 0.04346,
+        "active": 0.00233,
+        "age_bin": 0.00117,
+        "alco": 0.00678,
+        "gluc": 0.00199,
+        "ap_lo": 0.00175,
+        "bmi": 0.0188,
+        "smoke": 0.00061,
+        "weight": 0.00315,
+        "cholesterol": 0.0056,
+        "height": 0.00172,
+        "gender": 8e-05
+      }
+    },
+    "block_type_share": {
+      "GP": {
+        "composition": 0.096,
+        "quantiles": 0.612,
+        "stratum": 0.292
+      },
+      "RF": {
+        "composition": 0.093,
+        "quantiles": 0.861,
+        "stratum": 0.046
+      }
+    },
+    "rank_corr": {
+      "GP": 0.9340659340659341,
+      "RF": 0.9395604395604396,
+      "GP vs RF (SHAP)": 0.5494505494505494
+    },
+    "quantiles": [
+      {
+        "learner": "GP",
+        "attribute": "age_y",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.01397,
+        "spearman_value_shap": 0.99028,
+        "shap_range": 0.0647
+      },
+      {
+        "learner": "GP",
+        "attribute": "age_y",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.01295,
+        "spearman_value_shap": 0.99024,
+        "shap_range": 0.0615
+      },
+      {
+        "learner": "GP",
+        "attribute": "age_y",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00952,
+        "spearman_value_shap": 0.98576,
+        "shap_range": 0.04484
+      },
+      {
+        "learner": "GP",
+        "attribute": "height",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00288,
+        "spearman_value_shap": 0.59617,
+        "shap_range": 0.01739
+      },
+      {
+        "learner": "GP",
+        "attribute": "height",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00587,
+        "spearman_value_shap": -0.89854,
+        "shap_range": 0.02288
+      },
+      {
+        "learner": "GP",
+        "attribute": "height",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00475,
+        "spearman_value_shap": 0.87108,
+        "shap_range": 0.02433
+      },
+      {
+        "learner": "GP",
+        "attribute": "weight",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00614,
+        "spearman_value_shap": 0.9807,
+        "shap_range": 0.05153
+      },
+      {
+        "learner": "GP",
+        "attribute": "weight",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.0056,
+        "spearman_value_shap": -0.94103,
+        "shap_range": 0.04161
+      },
+      {
+        "learner": "GP",
+        "attribute": "weight",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00294,
+        "spearman_value_shap": 0.68393,
+        "shap_range": 0.03036
+      },
+      {
+        "learner": "GP",
+        "attribute": "bmi",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00248,
+        "spearman_value_shap": 0.72441,
+        "shap_range": 0.02101
+      },
+      {
+        "learner": "GP",
+        "attribute": "bmi",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00843,
+        "spearman_value_shap": -0.96979,
+        "shap_range": 0.05635
+      },
+      {
+        "learner": "GP",
+        "attribute": "bmi",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.01241,
+        "spearman_value_shap": 0.98449,
+        "shap_range": 0.1237
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_hi",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00284,
+        "spearman_value_shap": -0.60992,
+        "shap_range": 0.03199
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_hi",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.03403,
+        "spearman_value_shap": 0.88254,
+        "shap_range": 0.14552
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_hi",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.02349,
+        "spearman_value_shap": 0.899,
+        "shap_range": 0.16514
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_lo",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00382,
+        "spearman_value_shap": 0.67322,
+        "shap_range": 0.02684
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_lo",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00105,
+        "spearman_value_shap": 0.1702,
+        "shap_range": 0.06417
+      },
+      {
+        "learner": "GP",
+        "attribute": "ap_lo",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00556,
+        "spearman_value_shap": 0.74314,
+        "shap_range": 0.02624
+      },
+      {
+        "learner": "RF",
+        "attribute": "age_y",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.0204,
+        "spearman_value_shap": 0.97337,
+        "shap_range": 0.11934
+      },
+      {
+        "learner": "RF",
+        "attribute": "age_y",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.01335,
+        "spearman_value_shap": 0.9271,
+        "shap_range": 0.09435
+      },
+      {
+        "learner": "RF",
+        "attribute": "age_y",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.01073,
+        "spearman_value_shap": 0.95775,
+        "shap_range": 0.05468
+      },
+      {
+        "learner": "RF",
+        "attribute": "height",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00118,
+        "spearman_value_shap": -0.48535,
+        "shap_range": 0.01015
+      },
+      {
+        "learner": "RF",
+        "attribute": "height",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00054,
+        "spearman_value_shap": -0.59923,
+        "shap_range": 0.0037
+      },
+      {
+        "learner": "RF",
+        "attribute": "height",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00058,
+        "spearman_value_shap": -0.63902,
+        "shap_range": 0.00411
+      },
+      {
+        "learner": "RF",
+        "attribute": "weight",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00084,
+        "spearman_value_shap": 0.25733,
+        "shap_range": 0.0136
+      },
+      {
+        "learner": "RF",
+        "attribute": "weight",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00058,
+        "spearman_value_shap": 0.36053,
+        "shap_range": 0.00476
+      },
+      {
+        "learner": "RF",
+        "attribute": "weight",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00228,
+        "spearman_value_shap": 0.7708,
+        "shap_range": 0.01864
+      },
+      {
+        "learner": "RF",
+        "attribute": "bmi",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.01385,
+        "spearman_value_shap": 0.74505,
+        "shap_range": 0.09993
+      },
+      {
+        "learner": "RF",
+        "attribute": "bmi",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.00388,
+        "spearman_value_shap": 0.87353,
+        "shap_range": 0.0181
+      },
+      {
+        "learner": "RF",
+        "attribute": "bmi",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00533,
+        "spearman_value_shap": 0.92395,
+        "shap_range": 0.02432
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_hi",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00038,
+        "spearman_value_shap": 0.68763,
+        "shap_range": 0.00567
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_hi",
+        "quantile": "Q50",
+        "mean_abs_shap": 0.02044,
+        "spearman_value_shap": 0.8687,
+        "shap_range": 0.07936
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_hi",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.0343,
+        "spearman_value_shap": 0.85991,
+        "shap_range": 0.14532
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_lo",
+        "quantile": "Q25",
+        "mean_abs_shap": 0.00087,
+        "spearman_value_shap": 0.62707,
+        "shap_range": 0.00744
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_lo",
+        "quantile": "Q50",
+        "mean_abs_shap": 2e-05,
+        "spearman_value_shap": 0.17288,
+        "shap_range": 0.00067
+      },
+      {
+        "learner": "RF",
+        "attribute": "ap_lo",
+        "quantile": "Q75",
+        "mean_abs_shap": 0.00115,
+        "spearman_value_shap": 0.69501,
+        "shap_range": 0.00765
+      }
+    ],
+    "local": [
+      {
+        "gid": 81,
+        "gender": 1.0,
+        "age_bin": 65.0,
+        "smoke": 0.0,
+        "active": 0.0,
+        "gluc": 3.0,
+        "n_g": 30.0,
+        "y": 0.8666666666666667,
+        "predicted": 0.8104185384231535
+      },
+      {
+        "gid": 1,
+        "gender": 1.0,
+        "age_bin": 39.0,
+        "smoke": 0.0,
+        "active": 1.0,
+        "gluc": 1.0,
+        "n_g": 797.0,
+        "y": 0.18820577164366373,
+        "predicted": 0.2339848709719007
+      }
+    ],
+    "settings": {
+      "learners": [
+        "GP",
+        "RF"
+      ],
+      "repetitions": 3,
+      "samples": 300
+    }
+  },
+  "fay_herriot": {
+    "table": [
+      {
+        "Covariates": "Stratum-only",
+        "Features": 5,
+        "RMSE": "0.0730 \u00b1 0.0007",
+        "R2": "0.740",
+        "WRMSE": "0.0437",
+        "rho": "0.00",
+        "sigma2_u": "0.00116"
+      },
+      {
+        "Covariates": "Area means (FH canonical)",
+        "Features": 14,
+        "RMSE": "0.0645 \u00b1 0.0012",
+        "R2": "0.797",
+        "WRMSE": "0.0388",
+        "rho": "0.33",
+        "sigma2_u": "0.00054"
+      },
+      {
+        "Covariates": "Mean/SD\u2013Categorical",
+        "Features": 20,
+        "RMSE": "0.0649 \u00b1 0.0014",
+        "R2": "0.794",
+        "WRMSE": "0.0391",
+        "rho": "0.31",
+        "sigma2_u": "0.00049"
+      },
+      {
+        "Covariates": "Quantile",
+        "Features": 23,
+        "RMSE": "0.0609 \u00b1 0.0014",
+        "R2": "0.819",
+        "WRMSE": "0.0410",
+        "rho": "0.49",
+        "sigma2_u": "0.00040"
+      },
+      {
+        "Covariates": "Quantile\u2013Categorical",
+        "Features": 26,
+        "RMSE": "0.0622 \u00b1 0.0013",
+        "R2": "0.811",
+        "WRMSE": "0.0408",
+        "rho": "0.43",
+        "sigma2_u": "0.00035"
+      }
+    ],
+    "contrasts": [
+      {
+        "contrast": "GP Quantile\u2013Categorical \u2212 FH area means",
+        "median_diff": -0.00976,
+        "wins": 10,
+        "p_wilcoxon": 0.00195
+      },
+      {
+        "contrast": "FH Quantile\u2013Categorical \u2212 FH area means",
+        "median_diff": -0.00231,
+        "wins": 10,
+        "p_wilcoxon": 0.00195
+      }
+    ]
+  },
+  "population_shift": {
+    "mean_rank": {
+      "leave-one-gender-out": {
+        "Stratum-only": 3.14,
+        "Mean/SD\u2013Categorical": 3.0,
+        "Moment\u2013Categorical": 3.0,
+        "Quantile": 3.71,
+        "Quantile\u2013Categorical": 3.14,
+        "Kernel mean embedding": 5.0
+      },
+      "leave-one-glucose-level-out": {
+        "Stratum-only": 6.0,
+        "Mean/SD\u2013Categorical": 2.57,
+        "Moment\u2013Categorical": 2.86,
+        "Quantile": 1.86,
+        "Quantile\u2013Categorical": 3.43,
+        "Kernel mean embedding": 4.29
+      },
+      "leave-one-smoking-status-out": {
+        "Stratum-only": 2.86,
+        "Mean/SD\u2013Categorical": 3.14,
+        "Moment\u2013Categorical": 4.57,
+        "Quantile": 2.71,
+        "Quantile\u2013Categorical": 3.0,
+        "Kernel mean embedding": 4.71
+      }
+    },
+    "wins_vs_meansd_cat": {
+      "leave-one-gender-out": 3,
+      "leave-one-smoking-status-out": 4,
+      "leave-one-glucose-level-out": 2
+    }
+  },
+  "boundary_conditions": {
+    "rmse": [
+      {
+        "setting": "standard filter",
+        "rep": "Mean/SD",
+        "Ridge": 0.0629,
+        "Fractional logit": 0.0627,
+        "kNN": 0.0706,
+        "GP": 0.0611,
+        "RF": 0.0653,
+        "Extra Trees": 0.0633,
+        "GBM": 0.0659,
+        "mean rank": 4.5714
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Mean/SD\u2013Categorical",
+        "Ridge": 0.0641,
+        "Fractional logit": 0.0636,
+        "kNN": 0.0746,
+        "GP": 0.0626,
+        "RF": 0.0651,
+        "Extra Trees": 0.0625,
+        "GBM": 0.0661,
+        "mean rank": 5.2857
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Median/IQR",
+        "Ridge": 0.0634,
+        "Fractional logit": 0.0623,
+        "kNN": 0.0688,
+        "GP": 0.0563,
+        "RF": 0.0656,
+        "Extra Trees": 0.0618,
+        "GBM": 0.0607,
+        "mean rank": 3.5714
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Median/IQR\u2013Categorical",
+        "Ridge": 0.0644,
+        "Fractional logit": 0.0629,
+        "kNN": 0.0703,
+        "GP": 0.0569,
+        "RF": 0.0658,
+        "Extra Trees": 0.0612,
+        "GBM": 0.0618,
+        "mean rank": 4.5714
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Quantile",
+        "Ridge": 0.0586,
+        "Fractional logit": 0.0579,
+        "kNN": 0.0654,
+        "GP": 0.0549,
+        "RF": 0.0616,
+        "Extra Trees": 0.0608,
+        "GBM": 0.059,
+        "mean rank": 1.2857
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Quantile\u2013Categorical",
+        "Ridge": 0.0598,
+        "Fractional logit": 0.0585,
+        "kNN": 0.067,
+        "GP": 0.0548,
+        "RF": 0.0614,
+        "Extra Trees": 0.0608,
+        "GBM": 0.0604,
+        "mean rank": 1.7143
+      },
+      {
+        "setting": "standard filter",
+        "rep": "Stratum-only",
+        "Ridge": 0.0723,
+        "Fractional logit": 0.0721,
+        "kNN": 0.0825,
+        "GP": 0.0657,
+        "RF": 0.07,
+        "Extra Trees": 0.0736,
+        "GBM": 0.0693,
+        "mean rank": 7.0
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Mean/SD",
+        "Ridge": 0.0644,
+        "Fractional logit": 0.0641,
+        "kNN": 0.071,
+        "GP": 0.0625,
+        "RF": 0.0682,
+        "Extra Trees": 0.0645,
+        "GBM": 0.0699,
+        "mean rank": 5.4286
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Mean/SD\u2013Categorical",
+        "Ridge": 0.0655,
+        "Fractional logit": 0.0648,
+        "kNN": 0.0747,
+        "GP": 0.0637,
+        "RF": 0.0672,
+        "Extra Trees": 0.0645,
+        "GBM": 0.0689,
+        "mean rank": 5.5714
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Median/IQR",
+        "Ridge": 0.0623,
+        "Fractional logit": 0.0614,
+        "kNN": 0.0709,
+        "GP": 0.0571,
+        "RF": 0.0648,
+        "Extra Trees": 0.0604,
+        "GBM": 0.0591,
+        "mean rank": 3.0
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Median/IQR\u2013Categorical",
+        "Ridge": 0.0633,
+        "Fractional logit": 0.0621,
+        "kNN": 0.0726,
+        "GP": 0.0579,
+        "RF": 0.0646,
+        "Extra Trees": 0.0601,
+        "GBM": 0.0605,
+        "mean rank": 3.5714
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Quantile",
+        "Ridge": 0.0591,
+        "Fractional logit": 0.0582,
+        "kNN": 0.066,
+        "GP": 0.0553,
+        "RF": 0.0613,
+        "Extra Trees": 0.062,
+        "GBM": 0.0578,
+        "mean rank": 1.5714
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Quantile\u2013Categorical",
+        "Ridge": 0.0601,
+        "Fractional logit": 0.0586,
+        "kNN": 0.0679,
+        "GP": 0.0553,
+        "RF": 0.061,
+        "Extra Trees": 0.0615,
+        "GBM": 0.0587,
+        "mean rank": 2.0
+      },
+      {
+        "setting": "strict filter",
+        "rep": "Stratum-only",
+        "Ridge": 0.0718,
+        "Fractional logit": 0.0717,
+        "kNN": 0.0819,
+        "GP": 0.0657,
+        "RF": 0.0702,
+        "Extra Trees": 0.0744,
+        "GBM": 0.0695,
+        "mean rank": 6.8571
+      }
+    ],
+    "contrasts": [
+      {
+        "setting": "standard filter",
+        "learner": "Ridge",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": 0.00029,
+        "wins": 3,
+        "p": 0.23242
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Ridge",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00457,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Ridge",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00422,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Fractional logit",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00046,
+        "wins": 6,
+        "p": 0.49219
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Fractional logit",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00422,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Fractional logit",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00471,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "kNN",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00126,
+        "wins": 9,
+        "p": 0.00391
+      },
+      {
+        "setting": "standard filter",
+        "learner": "kNN",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00331,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "kNN",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00545,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GP",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00408,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GP",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00143,
+        "wins": 8,
+        "p": 0.00977
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GP",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00607,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "RF",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": 1e-05,
+        "wins": 5,
+        "p": 0.625
+      },
+      {
+        "setting": "standard filter",
+        "learner": "RF",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00384,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "RF",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00383,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Extra Trees",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00075,
+        "wins": 7,
+        "p": 0.02734
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Extra Trees",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00053,
+        "wins": 9,
+        "p": 0.02734
+      },
+      {
+        "setting": "standard filter",
+        "learner": "Extra Trees",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00277,
+        "wins": 8,
+        "p": 0.01367
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GBM",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00531,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GBM",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00157,
+        "wins": 8,
+        "p": 0.01953
+      },
+      {
+        "setting": "standard filter",
+        "learner": "GBM",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00762,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Ridge",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00236,
+        "wins": 8,
+        "p": 0.00977
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Ridge",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00297,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Ridge",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.0051,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Fractional logit",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00284,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Fractional logit",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00312,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Fractional logit",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00573,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "kNN",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.0002,
+        "wins": 6,
+        "p": 0.625
+      },
+      {
+        "setting": "strict filter",
+        "learner": "kNN",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.0054,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "kNN",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00519,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GP",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00517,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GP",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00178,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GP",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00702,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "RF",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00354,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "RF",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00333,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "RF",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00645,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Extra Trees",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.00421,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Extra Trees",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": 0.00172,
+        "wins": 2,
+        "p": 0.04883
+      },
+      {
+        "setting": "strict filter",
+        "learner": "Extra Trees",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.00195,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GBM",
+        "contrast": "Median/IQR \u2212 Mean/SD",
+        "median_diff": -0.01115,
+        "wins": 10,
+        "p": 0.00195
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GBM",
+        "contrast": "Quantile \u2212 Median/IQR",
+        "median_diff": -0.00151,
+        "wins": 8,
+        "p": 0.03711
+      },
+      {
+        "setting": "strict filter",
+        "learner": "GBM",
+        "contrast": "Quantile \u2212 Mean/SD",
+        "median_diff": -0.01298,
+        "wins": 10,
+        "p": 0.00195
+      }
+    ]
+  },
+  "software": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "sklearn": "1.8.0",
+    "cpu_count": 1
+  }
+}
