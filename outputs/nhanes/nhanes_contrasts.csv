@@ -1,0 +1,36 @@
+learner,contrast,median_diff,wins,p
+Ridge,Quantile–Categorical − Mean/SD–Categorical,0.004006789109211904,0,0.001953125
+Ridge,Quantile − Mean/SD,0.003336559568473712,0,0.001953125
+Ridge,Median/IQR − Mean/SD,0.0022029034092874954,0,0.001953125
+Ridge,Quantile–Categorical − Stratum-only,-0.0019222039970466474,10,0.001953125
+Ridge,Quantile–Categorical − Kernel mean embedding,0.003150695707523316,0,0.001953125
+Fractional logit,Quantile–Categorical − Mean/SD–Categorical,0.0011554222139308415,2,0.009765625
+Fractional logit,Quantile − Mean/SD,0.0018292548430436165,0,0.001953125
+Fractional logit,Median/IQR − Mean/SD,0.000929429041366444,0,0.001953125
+Fractional logit,Quantile–Categorical − Stratum-only,-0.0026552824923653587,10,0.001953125
+Fractional logit,Quantile–Categorical − Kernel mean embedding,0.000909175473294551,2,0.048828125
+kNN,Quantile–Categorical − Mean/SD–Categorical,-0.004482461643970679,10,0.001953125
+kNN,Quantile − Mean/SD,-0.007484442370669104,10,0.001953125
+kNN,Median/IQR − Mean/SD,-0.0011063612954603647,6,0.556640625
+kNN,Quantile–Categorical − Stratum-only,-0.01992484466203145,10,0.001953125
+kNN,Quantile–Categorical − Kernel mean embedding,-0.0017371225201551661,7,0.02734375
+GP,Quantile–Categorical − Mean/SD–Categorical,-0.0007231531617383352,7,0.232421875
+GP,Quantile − Mean/SD,-0.0002067178157050993,5,0.625
+GP,Median/IQR − Mean/SD,-0.000551455061770758,6,0.193359375
+GP,Quantile–Categorical − Stratum-only,-0.0014607168401527468,10,0.001953125
+GP,Quantile–Categorical − Kernel mean embedding,-0.0006562654564616181,7,0.130859375
+RF,Quantile–Categorical − Mean/SD–Categorical,-0.0016613824452857348,10,0.001953125
+RF,Quantile − Mean/SD,-0.0019360174285613617,9,0.00390625
+RF,Median/IQR − Mean/SD,-0.0010461929083793314,7,0.037109375
+RF,Quantile–Categorical − Stratum-only,0.004407010679628402,0,0.001953125
+RF,Quantile–Categorical − Kernel mean embedding,0.0013001793708157412,3,0.064453125
+Extra Trees,Quantile–Categorical − Mean/SD–Categorical,-0.00283199151688349,10,0.001953125
+Extra Trees,Quantile − Mean/SD,-0.002199935898662398,10,0.001953125
+Extra Trees,Median/IQR − Mean/SD,-0.0013853053112158654,9,0.005859375
+Extra Trees,Quantile–Categorical − Stratum-only,-0.0036371586621865674,9,0.005859375
+Extra Trees,Quantile–Categorical − Kernel mean embedding,0.0008991281685422868,1,0.005859375
+GBM,Quantile–Categorical − Mean/SD–Categorical,-0.0028868938482771098,10,0.001953125
+GBM,Quantile − Mean/SD,-0.0031303548762884534,10,0.001953125
+GBM,Median/IQR − Mean/SD,-0.0006004585951313313,7,0.556640625
+GBM,Quantile–Categorical − Stratum-only,0.001078408066227221,2,0.130859375
+GBM,Quantile–Categorical − Kernel mean embedding,0.0004758880422944915,3,0.556640625

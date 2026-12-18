@@ -1,0 +1,489 @@
+{
+ "flow": {
+  "age_bin_width": 5,
+  "raw": 22497,
+  "adults_age_range": 21012,
+  "analysed": 15975,
+  "strata": 161
+ },
+ "floor": {
+  "RMSE_floor": 0.0313,
+  "WRMSE_floor": 0.0252,
+  "R2_max": 0.8632
+ },
+ "cycles": [
+  "2011-2012",
+  "2013-2014",
+  "2015-2016",
+  "2017-2018"
+ ],
+ "group_size": [
+  30,
+  87.0,
+  254
+ ],
+ "prevalence": [
+  0.0,
+  0.0746,
+  0.4
+ ],
+ "grid": [
+  {
+   "rep": "Stratum-only",
+   "Ridge": 0.0434,
+   "Fractional logit": 0.0375,
+   "kNN": 0.0597,
+   "GP": 0.0366,
+   "RF": 0.0386,
+   "Extra Trees": 0.0427,
+   "GBM": 0.0395,
+   "mean rank": 6.71
+  },
+  {
+   "rep": "Mean/SD",
+   "Ridge": 0.0374,
+   "Fractional logit": 0.0333,
+   "kNN": 0.047,
+   "GP": 0.0356,
+   "RF": 0.0434,
+   "Extra Trees": 0.0415,
+   "GBM": 0.043,
+   "mean rank": 5.0
+  },
+  {
+   "rep": "Mean/SD\u2013Categorical",
+   "Ridge": 0.0375,
+   "Fractional logit": 0.0336,
+   "kNN": 0.0442,
+   "GP": 0.0358,
+   "RF": 0.0444,
+   "Extra Trees": 0.0423,
+   "GBM": 0.044,
+   "mean rank": 5.86
+  },
+  {
+   "rep": "Median/IQR",
+   "Ridge": 0.0397,
+   "Fractional logit": 0.0346,
+   "kNN": 0.0464,
+   "GP": 0.0351,
+   "RF": 0.0425,
+   "Extra Trees": 0.04,
+   "GBM": 0.0427,
+   "mean rank": 4.57
+  },
+  {
+   "rep": "Median/IQR\u2013Categorical",
+   "Ridge": 0.0405,
+   "Fractional logit": 0.0349,
+   "kNN": 0.0448,
+   "GP": 0.0347,
+   "RF": 0.0437,
+   "Extra Trees": 0.0401,
+   "GBM": 0.0431,
+   "mean rank": 5.57
+  },
+  {
+   "rep": "Moment\u2013Categorical",
+   "Ridge": 0.037,
+   "Fractional logit": 0.0341,
+   "kNN": 0.0439,
+   "GP": 0.0363,
+   "RF": 0.044,
+   "Extra Trees": 0.0414,
+   "GBM": 0.0441,
+   "mean rank": 5.71
+  },
+  {
+   "rep": "Quantile",
+   "Ridge": 0.0408,
+   "Fractional logit": 0.0351,
+   "kNN": 0.0397,
+   "GP": 0.0354,
+   "RF": 0.0415,
+   "Extra Trees": 0.0393,
+   "GBM": 0.04,
+   "mean rank": 3.86
+  },
+  {
+   "rep": "Quantile\u2013Categorical",
+   "Ridge": 0.0414,
+   "Fractional logit": 0.0346,
+   "kNN": 0.0394,
+   "GP": 0.0352,
+   "RF": 0.0428,
+   "Extra Trees": 0.0397,
+   "GBM": 0.0406,
+   "mean rank": 4.29
+  },
+  {
+   "rep": "Kernel mean embedding",
+   "Ridge": 0.0379,
+   "Fractional logit": 0.0339,
+   "kNN": 0.0409,
+   "GP": 0.0359,
+   "RF": 0.0416,
+   "Extra Trees": 0.0383,
+   "GBM": 0.0402,
+   "mean rank": 3.43
+  }
+ ],
+ "references": [
+  {
+   "rep": "Individual GB",
+   "RMSE": 0.0357,
+   "WRMSE": 0.0315,
+   "R2": 0.8212
+  },
+  {
+   "rep": "Individual LR",
+   "RMSE": 0.0353,
+   "WRMSE": 0.0314,
+   "R2": 0.8254
+  }
+ ],
+ "best_ref": "Individual LR",
+ "rho": [
+  {
+   "rep": "Stratum-only",
+   "Ridge": 0.0,
+   "Fractional logit": 0.0,
+   "kNN": 0.0,
+   "GP": 0.0,
+   "RF": 0.0,
+   "Extra Trees": 0.0,
+   "GBM": 0.0
+  },
+  {
+   "rep": "Mean/SD",
+   "Ridge": 0.709,
+   "Fractional logit": 2.369,
+   "kNN": 0.459,
+   "GP": 0.103,
+   "RF": -1.523,
+   "Extra Trees": 0.079,
+   "GBM": -0.8
+  },
+  {
+   "rep": "Mean/SD\u2013Categorical",
+   "Ridge": 0.702,
+   "Fractional logit": 2.102,
+   "kNN": 0.57,
+   "GP": -0.001,
+   "RF": -1.788,
+   "Extra Trees": -0.006,
+   "GBM": -1.049
+  },
+  {
+   "rep": "Median/IQR",
+   "Ridge": 0.423,
+   "Fractional logit": 1.47,
+   "kNN": 0.48,
+   "GP": 1.872,
+   "RF": -1.319,
+   "Extra Trees": 0.287,
+   "GBM": -0.737
+  },
+  {
+   "rep": "Median/IQR\u2013Categorical",
+   "Ridge": 0.33,
+   "Fractional logit": 1.341,
+   "kNN": 0.546,
+   "GP": 1.188,
+   "RF": -1.614,
+   "Extra Trees": 0.274,
+   "GBM": -0.881
+  },
+  {
+   "rep": "Moment\u2013Categorical",
+   "Ridge": 0.769,
+   "Fractional logit": 1.755,
+   "kNN": 0.583,
+   "GP": 2.713,
+   "RF": -1.693,
+   "Extra Trees": 0.094,
+   "GBM": -1.072
+  },
+  {
+   "rep": "Quantile",
+   "Ridge": 0.291,
+   "Fractional logit": 1.223,
+   "kNN": 0.771,
+   "GP": 0.252,
+   "RF": -0.994,
+   "Extra Trees": 0.391,
+   "GBM": -0.178
+  },
+  {
+   "rep": "Quantile\u2013Categorical",
+   "Ridge": 0.226,
+   "Fractional logit": 1.503,
+   "kNN": 0.785,
+   "GP": -0.232,
+   "RF": -1.353,
+   "Extra Trees": 0.339,
+   "GBM": -0.33
+  },
+  {
+   "rep": "Kernel mean embedding",
+   "Ridge": 0.664,
+   "Fractional logit": 1.906,
+   "kNN": 0.715,
+   "GP": -0.303,
+   "RF": -1.122,
+   "Extra Trees": 0.505,
+   "GBM": -0.23
+  }
+ ],
+ "contrasts": [
+  {
+   "learner": "Ridge",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": 0.00401,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Ridge",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": 0.00334,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Ridge",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": 0.0022,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Ridge",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": -0.00192,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "Ridge",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": 0.00315,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Fractional logit",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": 0.00116,
+   "wins": 2,
+   "p": 0.00977
+  },
+  {
+   "learner": "Fractional logit",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": 0.00183,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Fractional logit",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": 0.00093,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "Fractional logit",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": -0.00266,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "Fractional logit",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": 0.00091,
+   "wins": 2,
+   "p": 0.04883
+  },
+  {
+   "learner": "kNN",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": -0.00448,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "kNN",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": -0.00748,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "kNN",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": -0.00111,
+   "wins": 6,
+   "p": 0.55664
+  },
+  {
+   "learner": "kNN",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": -0.01992,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "kNN",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": -0.00174,
+   "wins": 7,
+   "p": 0.02734
+  },
+  {
+   "learner": "GP",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": -0.00072,
+   "wins": 7,
+   "p": 0.23242
+  },
+  {
+   "learner": "GP",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": -0.00021,
+   "wins": 5,
+   "p": 0.625
+  },
+  {
+   "learner": "GP",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": -0.00055,
+   "wins": 6,
+   "p": 0.19336
+  },
+  {
+   "learner": "GP",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": -0.00146,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "GP",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": -0.00066,
+   "wins": 7,
+   "p": 0.13086
+  },
+  {
+   "learner": "RF",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": -0.00166,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "RF",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": -0.00194,
+   "wins": 9,
+   "p": 0.00391
+  },
+  {
+   "learner": "RF",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": -0.00105,
+   "wins": 7,
+   "p": 0.03711
+  },
+  {
+   "learner": "RF",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": 0.00441,
+   "wins": 0,
+   "p": 0.00195
+  },
+  {
+   "learner": "RF",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": 0.0013,
+   "wins": 3,
+   "p": 0.06445
+  },
+  {
+   "learner": "Extra Trees",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": -0.00283,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "Extra Trees",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": -0.0022,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "Extra Trees",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": -0.00139,
+   "wins": 9,
+   "p": 0.00586
+  },
+  {
+   "learner": "Extra Trees",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": -0.00364,
+   "wins": 9,
+   "p": 0.00586
+  },
+  {
+   "learner": "Extra Trees",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": 0.0009,
+   "wins": 1,
+   "p": 0.00586
+  },
+  {
+   "learner": "GBM",
+   "contrast": "Quantile\u2013Categorical \u2212 Mean/SD\u2013Categorical",
+   "median_diff": -0.00289,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "GBM",
+   "contrast": "Quantile \u2212 Mean/SD",
+   "median_diff": -0.00313,
+   "wins": 10,
+   "p": 0.00195
+  },
+  {
+   "learner": "GBM",
+   "contrast": "Median/IQR \u2212 Mean/SD",
+   "median_diff": -0.0006,
+   "wins": 7,
+   "p": 0.55664
+  },
+  {
+   "learner": "GBM",
+   "contrast": "Quantile\u2013Categorical \u2212 Stratum-only",
+   "median_diff": 0.00108,
+   "wins": 2,
+   "p": 0.13086
+  },
+  {
+   "learner": "GBM",
+   "contrast": "Quantile\u2013Categorical \u2212 Kernel mean embedding",
+   "median_diff": 0.00048,
+   "wins": 3,
+   "p": 0.55664
+  }
+ ],
+ "friedman": {
+  "chi2": 8.380952380952408,
+  "p": 0.3971692463582223
+ }
+}

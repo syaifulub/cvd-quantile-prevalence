@@ -1,0 +1,3 @@
+rep,RMSE,WRMSE,R2
+Individual GB,0.0357,0.0315,0.8212
+Individual LR,0.0353,0.0314,0.8254
