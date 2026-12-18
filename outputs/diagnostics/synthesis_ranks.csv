@@ -1,0 +1,31 @@
+setting,representation,Ridge,Fractional logit,kNN,GP,RF,Extra Trees,GBM
+Kaggle cardio (primary),Stratum-only,9.0,9.0,9.0,9.0,9.0,9.0,9.0
+Kaggle cardio (primary),Mean/SD,4.0,5.0,5.0,6.0,4.0,8.0,7.0
+Kaggle cardio (primary),Mean/SD–Categorical,6.0,6.0,8.0,8.0,3.0,4.0,8.0
+Kaggle cardio (primary),Median/IQR,5.0,4.0,4.0,3.0,5.0,3.0,3.0
+Kaggle cardio (primary),Median/IQR–Categorical,,,,,,,
+Kaggle cardio (primary),Moment,7.0,7.0,6.0,5.0,8.0,6.5,5.0
+Kaggle cardio (primary),Moment–Categorical,8.0,8.0,7.0,7.0,6.0,5.0,6.0
+Kaggle cardio (primary),Quantile,1.0,1.0,1.0,2.0,2.0,1.5,1.0
+Kaggle cardio (primary),Quantile–Categorical,2.0,2.0,3.0,1.0,1.0,1.5,2.0
+Kaggle cardio (primary),Kernel mean embedding,3.0,3.0,2.0,4.0,7.0,6.5,4.0
+Semi-synthetic (5 scenarios),Stratum-only,8.0,8.0,1.0,7.6,1.0,5.2,1.0
+Semi-synthetic (5 scenarios),Mean/SD,4.0,4.3,6.8,4.5,5.6,6.2,6.5
+Semi-synthetic (5 scenarios),Mean/SD–Categorical,1.0,1.0,4.6,1.0,4.1,1.4,3.2
+Semi-synthetic (5 scenarios),Median/IQR,6.0,6.0,6.2,7.0,3.7,7.1,6.5
+Semi-synthetic (5 scenarios),Median/IQR–Categorical,2.9,2.9,3.6,2.4,2.0,1.6,2.3
+Semi-synthetic (5 scenarios),Moment,,,,,,,
+Semi-synthetic (5 scenarios),Moment–Categorical,2.1,2.1,8.0,4.5,8.0,3.3,5.1
+Semi-synthetic (5 scenarios),Quantile,7.0,7.0,3.8,6.4,6.8,7.1,7.2
+Semi-synthetic (5 scenarios),Quantile–Categorical,5.0,4.7,2.0,2.6,4.8,4.1,4.2
+Semi-synthetic (5 scenarios),Kernel mean embedding,,,,,,,
+NHANES 2011–2018,Stratum-only,9.0,9.0,9.0,9.0,1.0,9.0,1.0
+NHANES 2011–2018,Mean/SD,2.0,1.0,8.0,5.0,6.0,7.0,6.0
+NHANES 2011–2018,Mean/SD–Categorical,3.0,2.0,5.0,6.0,9.0,8.0,8.0
+NHANES 2011–2018,Median/IQR,5.0,5.5,7.0,2.0,4.0,4.0,5.0
+NHANES 2011–2018,Median/IQR–Categorical,6.0,7.0,6.0,1.0,7.0,5.0,7.0
+NHANES 2011–2018,Moment,,,,,,,
+NHANES 2011–2018,Moment–Categorical,1.0,4.0,4.0,8.0,8.0,6.0,9.0
+NHANES 2011–2018,Quantile,7.0,8.0,2.0,4.0,2.0,2.0,2.0
+NHANES 2011–2018,Quantile–Categorical,8.0,5.5,1.0,3.0,5.0,3.0,4.0
+NHANES 2011–2018,Kernel mean embedding,4.0,3.0,3.0,7.0,3.0,1.0,3.0
