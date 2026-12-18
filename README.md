@@ -1,77 +1,92 @@
-# Means or quantiles? Feature representations for learning group-level disease prevalence from aggregated data
+# Data
 
-Code and derived data for the paper
+This folder holds the data files used in the paper *Means or Quantiles? Feature Representations for Learning
+Group-Level Disease Prevalence from Aggregated Data*. Three sources are used; their availability differs.
 
-> Anam S., Jamalludin A.H., Zarkasi A., Dani A.T.R., Bukhori H.A., Mahanani D.M.
-> *Means or Quantiles? Feature Representations for Learning Group-Level Disease Prevalence from Aggregated Data.*
+| File | Source | Level | Included |
+|---|---|---|---|
+| `cardio_train.csv` | Kaggle Cardiovascular Disease dataset | individual | no (download, see below) |
+| `group_level_dataset.csv` | derived from the Kaggle data | 177 strata | yes |
+| `NHANES_CVD_2011_2018.csv` | NHANES 2011–2018 public-use files (CDC/NCHS) | individual | yes (subset of public-use variables) |
+| `notebooks/z_alizadeh_sani.xlsx` | UCI Machine Learning Repository | individual | no (download, see below) |
 
-The notebooks and scripts reproduce **every table, figure, and number** in the paper and its Supplementary
-Information from the raw data files.
+## 1. Kaggle Cardiovascular Disease dataset
 
-## Repository structure
-```
-notebooks/CVD_group_prevalence.ipynb   main analysis (Jupyter)
-notebooks/cvd_group_prevalence.py      same code as a plain script (percent-format cells)
-notebooks/Semisynthetic_ZAlizadehSani.ipynb  semi-synthetic simulation calibrated to Z-Alizadeh Sani (5 scenarios)
-notebooks/NHANES_external_validation.ipynb    downloads NHANES 2011-2018, builds the dataset, runs the external validation
-notebooks/nhanes_sensitivity.py             NHANES sensitivity analyses: survey-design weights and multiple imputation (Table S14)
-notebooks/shape_diagnostics.py              shape and quartile-novelty diagnostics across the three settings (Fig. 3, Table S13)
-notebooks/build_nhanes_2005_2010.py         builds NHANES 2005-2010 (cycles D-F) as a third, temporally independent dataset for testing the novelty diagnostic
-notebooks/timing.py                         computational cost of representations and learners (Table S16)
-data/NHANES_CVD_2011_2018.csv               participant-level NHANES dataset built by the notebook (public-domain source)
-data/group_level_dataset.csv           derived 177-stratum dataset (all representations)
-data/README.md                         data source and column dictionary
-outputs/                               results of the reference run (tables, figures, key_numbers.json)
-requirements.txt                       pinned package versions of the reference run
-```
+### Raw data (not redistributed)
+The individual-level data are the public *Cardiovascular Disease dataset* on Kaggle
+(Ulianova, 2019): https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset
 
-## How to run
-```bash
-pip install -r requirements.txt
-# download the Kaggle file (see data/README.md) to the repository root
-jupyter nbconvert --to notebook --execute notebooks/CVD_group_prevalence.ipynb
-# or: python notebooks/cvd_group_prevalence.py
-```
-Runtime of the reference run: about 30 minutes on a single CPU core (Python 3.12). All
-intermediate results are cached in `outputs/cache/`; delete that folder after changing the configuration.
+Download `cardio_train.csv` (70,000 records, 12 attributes plus `id`; the file is `;`-separated)
+and save it as `cardiovascular_disease_dataset_1.csv` in the repository root or set `DATA_PATH`
+in the notebook. The notebook detects the separator automatically and drops the `id` column.
 
-## Notebook parts and the paper
-| Part | Content | Paper |
+### Derived group-level dataset (included)
+`group_level_dataset.csv` contains the 177 population strata used in the paper:
+
+| Column(s) | Meaning |
+|---|---|
+| `gid` | stratum identifier |
+| `gender, age_bin, smoke, active, gluc` | stratifying variables (age_bin = midpoint of the 2-year bin, years) |
+| `n_g` | number of individuals in the stratum |
+| `y` | observed CVD prevalence |
+| `<attribute>__mean`, `__sd`, `__skew` | within-stratum mean, SD, skewness |
+| `<attribute>__q25`, `__q50`, `__q75` | within-stratum quartiles |
+| `cholesterol__p2`, `cholesterol__p3`, `alco__p1` | within-stratum category proportions |
+| `kme__000` ... `kme__099` | kernel mean embedding (random Fourier features, seed 0) |
+
+Attributes: `age_y` (years), `height` (cm), `weight` (kg), `bmi` (kg/m^2), `ap_hi`, `ap_lo` (mmHg).
+
+## 2. NHANES 2011–2018 (external validation)
+
+`NHANES_CVD_2011_2018.csv` contains 22,497 adults aged 20–80 years from the four NHANES cycles
+2011–2012, 2013–2014, 2015–2016, and 2017–2018. It is a subset of variables from the NHANES
+**public-use** files released by the US National Center for Health Statistics (NCHS),
+https://wwwn.cdc.gov/nchs/nhanes/. No restricted-use (Research Data Center) data are included.
+The file is rebuilt from the original CDC files by `notebooks/NHANES_external_validation.ipynb`;
+it is provided only for convenience and reproducibility.
+
+| Column | NHANES source | Meaning |
 |---|---|---|
-| 1–2 | configuration, filtering, stratification, noise floor | Methods: data, filtering, groups, noise floor |
-| 3 | 8 representations, 7 learners with fixed settings | Methods: representation, learners |
-| 4 | repeated 5-fold CV (R = 10), individual-level references | Methods: validation protocol, references |
-| 5–6 | result tables, statistical tests, recovery ratio, group-size tertiles, figures | Results: representation comparison, recovery, weighted accuracy; Tables S1–S3, S7 |
-| 7, 7b | block permutation importance, out-of-fold Shapley values | Results: Shapley analysis; Fig. 2; Table S5; Fig. S1 |
-| 8 | sensitivity analyses | Results: robustness; Table S6; Fig. S2 |
-| 8b | Fay–Herriot small-area baseline | Results: Fay–Herriot; Table S10 |
-| 8c | transfer to unseen subpopulations (leave-one-level-out) | Results: robustness; Table S4 |
-| 8d | boundary conditions: Median/IQR summaries, strict plausibility filter | Results: why quantiles help |
-| 9 | Random Forest tuning landscape (justification for fixed settings) | Results: robustness; Fig. S3 |
-| 10 | `key_numbers.json` with all numbers quoted in the text | — |
-| separate notebook | semi-synthetic simulation (5 scenarios × 10 data sets) | Results: semi-synthetic; Fig. S8; Table S8 |
-| separate notebook | NHANES 2011–2018 external validation | Results: NHANES; Fig. S9; Table S9 |
-| `nhanes_sensitivity.py` | survey-design weights; multiple imputation (M = 5) | Results: NHANES sensitivity; Table S14 |
-| `shape_diagnostics.py` | quartile novelty and shape indices; link to quartile advantage | Results: when do quartiles add information; Fig. 3; Table S13 |
-| — | synthesis of representation ranks across settings | Results: synthesis; Fig. 4 |
+| `cycle` | – | survey cycle |
+| `SEQN` | DEMO | public-use respondent sequence number (anonymous) |
+| `Age` | RIDAGEYR | age in years (top-coded at 80 by NCHS) |
+| `Sex` | RIAGENDR | 1 = male, 2 = female |
+| `RaceEthnicity` | RIDRETH3 | NHANES race/Hispanic origin code |
+| `IncomePovertyRatio` | INDFMPIR | family income to poverty ratio |
+| `SBP`, `DBP` | BPXSY1–4, BPXDI1–4 | mean of available systolic / diastolic readings (mmHg); diastolic 0 treated as missing |
+| `BMI`, `Waist`, `Height`, `Weight` | BMX | body measures (kg/m², cm, cm, kg) |
+| `HbA1c` | GHB (LBXGH) | glycohemoglobin (%) |
+| `TotalChol`, `HDL` | TCHOL (LBXTC), HDL (LBDHDD) | total and HDL cholesterol (mg/dL) |
+| `SmokingStatus` | SMQ020, SMQ040 | 0 = never, 1 = former, 2 = current smoker |
+| `Diabetes` | DIQ010 | 1 = told by a doctor (borderline coded 0) |
+| `HTN_selfreport` | BPQ020 | 1 = ever told of high blood pressure |
+| `BPmeds` | BPQ050A | 1 = currently taking antihypertensive medication |
+| `CVD` | MCQ160C, MCQ160E, MCQ160F | 1 = ever told of coronary heart disease, heart attack, or stroke (outcome) |
+| `WTMEC2YR`, `SDMVPSU`, `SDMVSTRA` | DEMO | examination weight, masked PSU and stratum (survey design) |
 
-## Semi-synthetic simulation
-Download `z+alizadeh+sani.zip` from the UCI Machine Learning Repository (dataset 412, CC BY 4.0,
-https://doi.org/10.24432/C5Q31T), extract `Z-Alizadeh sani dataset.xlsx`, save it as `z_alizadeh_sani.xlsx`
-next to `notebooks/Semisynthetic_ZAlizadehSani.ipynb`, and run the notebook (about 15 minutes on one CPU core).
-Results of the reference run are in `outputs/semisynthetic/`.
+The analysis applies plausibility limits and complete-case selection in the notebook, which gives
+161 strata with 15,975 adults (sex × 5-year age band × race/ethnicity × current smoking, n ≥ 30).
 
-## Reproducibility notes
-* Outer partitions use seeds 1001–1010; learner, Shapley, and random-feature seeds are fixed in the code.
-* Shapley values are computed with a built-in permutation-sampling estimator (no `shap` dependency).
-* Numbers may differ in the last digit across library versions; use `requirements.txt` for exact reproduction.
+### Terms of use (NCHS Data User Agreement)
 
-## License
-Code: MIT License (see `LICENSE`). Derived data: CC BY 4.0. The raw Kaggle data are subject to the
-terms of their original source and are not redistributed here.
+NHANES public-use data are released by NCHS for public use. Anyone using `NHANES_CVD_2011_2018.csv`
+must comply with the NCHS Data User Agreement, https://www.cdc.gov/nchs/data_access/restrictions.htm:
 
-## Availability
-The code is released only through this GitHub repository: https://github.com/syaifulub/cvd-quantile-prevalence
+1. use the data for statistical reporting and analysis only;
+2. make no attempt to learn the identity of any person in the data;
+3. do not link the data with individually identifiable data from other NCHS or non-NCHS datasets;
+4. do not assess the disclosure methods used to protect individuals or research re-identification methods.
 
-## Citation
-See `CITATION.cff`. Please cite the paper when using the code or the derived data.
+Please cite the original source:
+
+> Centers for Disease Control and Prevention, National Center for Health Statistics. National Health and
+> Nutrition Examination Survey Data, 2011–2018. Hyattsville, MD: U.S. Department of Health and Human Services.
+> https://wwwn.cdc.gov/nchs/nhanes/
+
+The MIT licence of this repository applies to the code only; it does not change the terms above.
+
+## 3. Z-Alizadeh Sani dataset (semi-synthetic simulation)
+
+The simulation is calibrated to the Z-Alizadeh Sani dataset (303 patients), available from the UCI Machine
+Learning Repository under a CC BY 4.0 licence: https://doi.org/10.24432/C5Q31T. Download the Excel file and save
+it as `notebooks/z_alizadeh_sani.xlsx` (the simulation and diagnostic scripts read it from there when run inside `notebooks/`). It is not redistributed here.
