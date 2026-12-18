@@ -1,0 +1,211 @@
+scenario,learner,A,B,metric,mean_diff,rel_excess,wins,n,p
+S1 location,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.004016292567306999,,0,10,0.001953125
+S1 location,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0065671661521774505,,0,10,0.001953125
+S1 location,Ridge,Quantile,Mean/SD,RMSE,0.0038561098992842442,,1,10,0.005859375
+S1 location,Ridge,Quantile,Mean/SD,RMSE_true,0.00646440398578977,,0,10,0.001953125
+S1 location,Ridge,Quantile–Categorical,Stratum-only,RMSE,-0.008939171143957158,,10,10,0.001953125
+S1 location,Ridge,Quantile–Categorical,Stratum-only,RMSE_true,-0.010100243851537518,,10,10,0.001953125
+S1 location,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.003743548221670228,,1,10,0.00390625
+S1 location,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.007124739509203467,,0,10,0.001953125
+S1 location,Fractional logit,Quantile,Mean/SD,RMSE,0.003678260073281381,,1,10,0.00390625
+S1 location,Fractional logit,Quantile,Mean/SD,RMSE_true,0.006711003451411256,,0,10,0.001953125
+S1 location,Fractional logit,Quantile–Categorical,Stratum-only,RMSE,-0.009516157166187353,,10,10,0.001953125
+S1 location,Fractional logit,Quantile–Categorical,Stratum-only,RMSE_true,-0.012553155987019244,,10,10,0.001953125
+S1 location,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.00025268028353294113,,4,10,0.921875
+S1 location,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.0005894650528067257,,4,10,0.76953125
+S1 location,kNN,Quantile,Mean/SD,RMSE,-0.0021519859533163472,,8,10,0.02734375
+S1 location,kNN,Quantile,Mean/SD,RMSE_true,-0.0022562544460338852,,9,10,0.009765625
+S1 location,kNN,Quantile–Categorical,Stratum-only,RMSE,0.018135110471937367,,0,10,0.001953125
+S1 location,kNN,Quantile–Categorical,Stratum-only,RMSE_true,0.021734579346035038,,0,10,0.001953125
+S1 location,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.001855344623027467,,2,10,0.01953125
+S1 location,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0032098554173613653,,1,10,0.00390625
+S1 location,GP,Quantile,Mean/SD,RMSE,0.0017699475986024866,,0,10,0.001953125
+S1 location,GP,Quantile,Mean/SD,RMSE_true,0.0032877397308699874,,0,10,0.001953125
+S1 location,GP,Quantile–Categorical,Stratum-only,RMSE,-0.004599556186904614,,8,10,0.01953125
+S1 location,GP,Quantile–Categorical,Stratum-only,RMSE_true,-0.004350464322873928,,10,10,0.001953125
+S1 location,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.0003533484323095734,,6,10,0.6953125
+S1 location,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.00044427775813012175,,5,10,0.76953125
+S1 location,RF,Quantile,Mean/SD,RMSE,8.931206547559828e-05,,6,10,1.0
+S1 location,RF,Quantile,Mean/SD,RMSE_true,0.00023289258673733076,,4,10,0.556640625
+S1 location,RF,Quantile–Categorical,Stratum-only,RMSE,0.01629486043681672,,0,10,0.001953125
+S1 location,RF,Quantile–Categorical,Stratum-only,RMSE_true,0.021661105256306833,,0,10,0.001953125
+S1 location,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0026875241129545764,,0,10,0.001953125
+S1 location,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.003196261274010892,,0,10,0.001953125
+S1 location,Extra Trees,Quantile,Mean/SD,RMSE,0.002092631655706481,,1,10,0.005859375
+S1 location,Extra Trees,Quantile,Mean/SD,RMSE_true,0.0022066498021452927,,0,10,0.001953125
+S1 location,Extra Trees,Quantile–Categorical,Stratum-only,RMSE,-0.00055993594152818,,6,10,0.556640625
+S1 location,Extra Trees,Quantile–Categorical,Stratum-only,RMSE_true,-0.00042690699117451313,,6,10,0.4921875
+S1 location,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0003374809443083271,,3,10,0.556640625
+S1 location,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.0003766785999198219,,6,10,0.556640625
+S1 location,GBM,Quantile,Mean/SD,RMSE,-0.000351159247336022,,5,10,0.845703125
+S1 location,GBM,Quantile,Mean/SD,RMSE_true,-0.001198364057922427,,8,10,0.232421875
+S1 location,GBM,Quantile–Categorical,Stratum-only,RMSE,0.007282955613813402,,0,10,0.001953125
+S1 location,GBM,Quantile–Categorical,Stratum-only,RMSE_true,0.010887576222354025,,0,10,0.001953125
+S2 location + scale,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.004344857565067904,,0,10,0.001953125
+S2 location + scale,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.006664030317208504,,0,10,0.001953125
+S2 location + scale,Ridge,Quantile,Mean/SD,RMSE,0.004172499689207412,,0,10,0.001953125
+S2 location + scale,Ridge,Quantile,Mean/SD,RMSE_true,0.006324365903293797,,0,10,0.001953125
+S2 location + scale,Ridge,Quantile–Categorical,Stratum-only,RMSE,-0.008109864129332204,,10,10,0.001953125
+S2 location + scale,Ridge,Quantile–Categorical,Stratum-only,RMSE_true,-0.009932866845184792,,10,10,0.001953125
+S2 location + scale,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0035951456350687165,,0,10,0.001953125
+S2 location + scale,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.007769750100840925,,0,10,0.001953125
+S2 location + scale,Fractional logit,Quantile,Mean/SD,RMSE,0.0036672707686211427,,0,10,0.001953125
+S2 location + scale,Fractional logit,Quantile,Mean/SD,RMSE_true,0.007234291240780027,,0,10,0.001953125
+S2 location + scale,Fractional logit,Quantile–Categorical,Stratum-only,RMSE,-0.008672536636653957,,10,10,0.001953125
+S2 location + scale,Fractional logit,Quantile–Categorical,Stratum-only,RMSE_true,-0.012067552406622831,,10,10,0.001953125
+S2 location + scale,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.0056263368490265,,9,10,0.00390625
+S2 location + scale,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.006027545030625497,,9,10,0.00390625
+S2 location + scale,kNN,Quantile,Mean/SD,RMSE,-0.008213747264271527,,10,10,0.001953125
+S2 location + scale,kNN,Quantile,Mean/SD,RMSE_true,-0.008292828168616125,,10,10,0.001953125
+S2 location + scale,kNN,Quantile–Categorical,Stratum-only,RMSE,0.01591107863207699,,0,10,0.001953125
+S2 location + scale,kNN,Quantile–Categorical,Stratum-only,RMSE_true,0.01947428359870328,,0,10,0.001953125
+S2 location + scale,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0011593186184017806,,2,10,0.130859375
+S2 location + scale,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0034653931097714022,,0,10,0.001953125
+S2 location + scale,GP,Quantile,Mean/SD,RMSE,0.001207470657045792,,4,10,0.16015625
+S2 location + scale,GP,Quantile,Mean/SD,RMSE_true,0.003547050182772697,,0,10,0.001953125
+S2 location + scale,GP,Quantile–Categorical,Stratum-only,RMSE,-0.0038727237175925147,,9,10,0.005859375
+S2 location + scale,GP,Quantile–Categorical,Stratum-only,RMSE_true,-0.00461523014820605,,10,10,0.001953125
+S2 location + scale,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0013827464503168158,,4,10,0.232421875
+S2 location + scale,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0017684856423961406,,4,10,0.130859375
+S2 location + scale,RF,Quantile,Mean/SD,RMSE,0.0019081014029418322,,1,10,0.037109375
+S2 location + scale,RF,Quantile,Mean/SD,RMSE_true,0.0023503564618882434,,2,10,0.048828125
+S2 location + scale,RF,Quantile–Categorical,Stratum-only,RMSE,0.01997438222077192,,0,10,0.001953125
+S2 location + scale,RF,Quantile–Categorical,Stratum-only,RMSE_true,0.02494186000226638,,0,10,0.001953125
+S2 location + scale,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0014308774503014828,,2,10,0.009765625
+S2 location + scale,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0028163796162401717,,0,10,0.001953125
+S2 location + scale,Extra Trees,Quantile,Mean/SD,RMSE,0.0006798823688492141,,2,10,0.232421875
+S2 location + scale,Extra Trees,Quantile,Mean/SD,RMSE_true,0.0016669421201886124,,2,10,0.048828125
+S2 location + scale,Extra Trees,Quantile–Categorical,Stratum-only,RMSE,0.00045372491998990004,,4,10,0.275390625
+S2 location + scale,Extra Trees,Quantile–Categorical,Stratum-only,RMSE_true,0.0007219674425835536,,5,10,0.4921875
+S2 location + scale,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0014944810544411386,,3,10,0.275390625
+S2 location + scale,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0014067491311094422,,3,10,0.232421875
+S2 location + scale,GBM,Quantile,Mean/SD,RMSE,0.0029796298522123356,,1,10,0.009765625
+S2 location + scale,GBM,Quantile,Mean/SD,RMSE_true,0.002735882770736729,,2,10,0.013671875
+S2 location + scale,GBM,Quantile–Categorical,Stratum-only,RMSE,0.009438498469670637,,0,10,0.001953125
+S2 location + scale,GBM,Quantile–Categorical,Stratum-only,RMSE_true,0.011820893161521517,,0,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0038849468327630107,,0,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.005010515013841135,,0,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile,Mean/SD,RMSE,0.004466325055652347,,0,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile,Mean/SD,RMSE_true,0.005409479483563591,,0,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile–Categorical,Stratum-only,RMSE,-0.010141142811730994,,10,10,0.001953125
+S3 location + scale + mixture,Ridge,Quantile–Categorical,Stratum-only,RMSE_true,-0.012613050535285285,,10,10,0.001953125
+S3 location + scale + mixture,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.002959108149141449,,0,10,0.001953125
+S3 location + scale + mixture,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.005128113506854698,,0,10,0.001953125
+S3 location + scale + mixture,Fractional logit,Quantile,Mean/SD,RMSE,0.003509568018130787,,1,10,0.00390625
+S3 location + scale + mixture,Fractional logit,Quantile,Mean/SD,RMSE_true,0.005460974835152221,,0,10,0.001953125
+S3 location + scale + mixture,Fractional logit,Quantile–Categorical,Stratum-only,RMSE,-0.011850499760878661,,10,10,0.001953125
+S3 location + scale + mixture,Fractional logit,Quantile–Categorical,Stratum-only,RMSE_true,-0.01743334429870938,,10,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.004808593302384247,,10,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.005020053840199877,,10,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile,Mean/SD,RMSE,-0.006851636701200826,,10,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile,Mean/SD,RMSE_true,-0.007184416498985757,,10,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile–Categorical,Stratum-only,RMSE,0.009756055273549523,,0,10,0.001953125
+S3 location + scale + mixture,kNN,Quantile–Categorical,Stratum-only,RMSE_true,0.0139548907898744,,0,10,0.001953125
+S3 location + scale + mixture,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0013370655206125398,,2,10,0.01953125
+S3 location + scale + mixture,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0023216563583729004,,0,10,0.001953125
+S3 location + scale + mixture,GP,Quantile,Mean/SD,RMSE,0.0016774776096728859,,1,10,0.009765625
+S3 location + scale + mixture,GP,Quantile,Mean/SD,RMSE_true,0.0027638159403654203,,0,10,0.001953125
+S3 location + scale + mixture,GP,Quantile–Categorical,Stratum-only,RMSE,-0.00874063249582115,,10,10,0.001953125
+S3 location + scale + mixture,GP,Quantile–Categorical,Stratum-only,RMSE_true,-0.011453335318548561,,10,10,0.001953125
+S3 location + scale + mixture,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0002443715853435377,,7,10,0.76953125
+S3 location + scale + mixture,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0006603419158664192,,5,10,0.845703125
+S3 location + scale + mixture,RF,Quantile,Mean/SD,RMSE,0.0005252098507062972,,5,10,0.76953125
+S3 location + scale + mixture,RF,Quantile,Mean/SD,RMSE_true,0.0009504402292355385,,3,10,0.431640625
+S3 location + scale + mixture,RF,Quantile–Categorical,Stratum-only,RMSE,0.012409163507818382,,0,10,0.001953125
+S3 location + scale + mixture,RF,Quantile–Categorical,Stratum-only,RMSE_true,0.01851013083016838,,0,10,0.001953125
+S3 location + scale + mixture,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0008277047497737306,,3,10,0.130859375
+S3 location + scale + mixture,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.00180320902956866,,1,10,0.00390625
+S3 location + scale + mixture,Extra Trees,Quantile,Mean/SD,RMSE,-0.000283251833956788,,5,10,1.0
+S3 location + scale + mixture,Extra Trees,Quantile,Mean/SD,RMSE_true,9.791234791609941e-05,,5,10,1.0
+S3 location + scale + mixture,Extra Trees,Quantile–Categorical,Stratum-only,RMSE,-0.0047383139939565465,,8,10,0.009765625
+S3 location + scale + mixture,Extra Trees,Quantile–Categorical,Stratum-only,RMSE_true,-0.0058263086331010894,,10,10,0.001953125
+S3 location + scale + mixture,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.0007007590444106489,,6,10,0.625
+S3 location + scale + mixture,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0004573745170244753,,4,10,0.6953125
+S3 location + scale + mixture,GBM,Quantile,Mean/SD,RMSE,-0.0003076001108253762,,5,10,0.76953125
+S3 location + scale + mixture,GBM,Quantile,Mean/SD,RMSE_true,0.001015620511509073,,4,10,0.275390625
+S3 location + scale + mixture,GBM,Quantile–Categorical,Stratum-only,RMSE,0.0022768891174714976,,4,10,0.375
+S3 location + scale + mixture,GBM,Quantile–Categorical,Stratum-only,RMSE_true,0.005524907853615063,,1,10,0.005859375
+S4 S2 + heaping,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.004163719767072244,,0,10,0.001953125
+S4 S2 + heaping,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.006421826352915302,,0,10,0.001953125
+S4 S2 + heaping,Ridge,Quantile,Mean/SD,RMSE,0.004125369376767203,,1,10,0.00390625
+S4 S2 + heaping,Ridge,Quantile,Mean/SD,RMSE_true,0.006212770549614448,,0,10,0.001953125
+S4 S2 + heaping,Ridge,Quantile–Categorical,Stratum-only,RMSE,-0.006928516387564122,,10,10,0.001953125
+S4 S2 + heaping,Ridge,Quantile–Categorical,Stratum-only,RMSE_true,-0.010162379304310066,,10,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0040173846508348605,,0,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.008203362267752938,,0,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile,Mean/SD,RMSE,0.0045511392394865695,,0,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile,Mean/SD,RMSE_true,0.00796732997741727,,0,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile–Categorical,Stratum-only,RMSE,-0.0077385679702008815,,10,10,0.001953125
+S4 S2 + heaping,Fractional logit,Quantile–Categorical,Stratum-only,RMSE_true,-0.012808603776031912,,10,10,0.001953125
+S4 S2 + heaping,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.0035227076964522985,,9,10,0.00390625
+S4 S2 + heaping,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.005163104181547444,,9,10,0.00390625
+S4 S2 + heaping,kNN,Quantile,Mean/SD,RMSE,-0.006124058575832508,,10,10,0.001953125
+S4 S2 + heaping,kNN,Quantile,Mean/SD,RMSE_true,-0.007716594231300863,,10,10,0.001953125
+S4 S2 + heaping,kNN,Quantile–Categorical,Stratum-only,RMSE,0.01590148921573602,,0,10,0.001953125
+S4 S2 + heaping,kNN,Quantile–Categorical,Stratum-only,RMSE_true,0.02022594976388139,,0,10,0.001953125
+S4 S2 + heaping,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0016428022744346571,,3,10,0.048828125
+S4 S2 + heaping,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0034891315265531365,,0,10,0.001953125
+S4 S2 + heaping,GP,Quantile,Mean/SD,RMSE,0.001578265287508629,,2,10,0.037109375
+S4 S2 + heaping,GP,Quantile,Mean/SD,RMSE_true,0.0034971170323740836,,0,10,0.001953125
+S4 S2 + heaping,GP,Quantile–Categorical,Stratum-only,RMSE,-0.0038408393825307223,,9,10,0.00390625
+S4 S2 + heaping,GP,Quantile–Categorical,Stratum-only,RMSE_true,-0.0052915780685032394,,9,10,0.00390625
+S4 S2 + heaping,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.0008581966398887878,,6,10,0.322265625
+S4 S2 + heaping,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.0011776235318439153,,6,10,0.193359375
+S4 S2 + heaping,RF,Quantile,Mean/SD,RMSE,-0.0005306829248482525,,7,10,0.322265625
+S4 S2 + heaping,RF,Quantile,Mean/SD,RMSE_true,-0.0009560868782226721,,6,10,0.275390625
+S4 S2 + heaping,RF,Quantile–Categorical,Stratum-only,RMSE,0.01539201330670767,,0,10,0.001953125
+S4 S2 + heaping,RF,Quantile–Categorical,Stratum-only,RMSE_true,0.021317780437705585,,0,10,0.001953125
+S4 S2 + heaping,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0007982082576684466,,4,10,0.431640625
+S4 S2 + heaping,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.002122374271801978,,3,10,0.02734375
+S4 S2 + heaping,Extra Trees,Quantile,Mean/SD,RMSE,2.307951371926034e-05,,5,10,0.921875
+S4 S2 + heaping,Extra Trees,Quantile,Mean/SD,RMSE_true,0.0012031517277031542,,2,10,0.232421875
+S4 S2 + heaping,Extra Trees,Quantile–Categorical,Stratum-only,RMSE,-0.0017825701177986055,,6,10,0.232421875
+S4 S2 + heaping,Extra Trees,Quantile–Categorical,Stratum-only,RMSE_true,-0.0003798031654720396,,4,10,0.921875
+S4 S2 + heaping,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE,-7.744185385480176e-05,,6,10,0.76953125
+S4 S2 + heaping,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.0007395341799636974,,6,10,0.4921875
+S4 S2 + heaping,GBM,Quantile,Mean/SD,RMSE,-0.000302296093477783,,5,10,0.6953125
+S4 S2 + heaping,GBM,Quantile,Mean/SD,RMSE_true,-0.0009943109827488708,,6,10,0.322265625
+S4 S2 + heaping,GBM,Quantile–Categorical,Stratum-only,RMSE,0.006762803552489219,,1,10,0.00390625
+S4 S2 + heaping,GBM,Quantile–Categorical,Stratum-only,RMSE_true,0.010087264091431928,,0,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.004335843231758105,,0,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.00663082148231488,,0,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile,Mean/SD,RMSE,0.00451307600393754,,0,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile,Mean/SD,RMSE_true,0.0065831631646690566,,0,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile–Categorical,Stratum-only,RMSE,-0.0072907370209554885,,10,10,0.001953125
+S5 S2 + contamination,Ridge,Quantile–Categorical,Stratum-only,RMSE_true,-0.008899091263068374,,10,10,0.001953125
+S5 S2 + contamination,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0038115806487786902,,1,10,0.00390625
+S5 S2 + contamination,Fractional logit,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.006994807034308506,,0,10,0.001953125
+S5 S2 + contamination,Fractional logit,Quantile,Mean/SD,RMSE,0.004140799141553252,,0,10,0.001953125
+S5 S2 + contamination,Fractional logit,Quantile,Mean/SD,RMSE_true,0.006620840601574207,,0,10,0.001953125
+S5 S2 + contamination,Fractional logit,Quantile–Categorical,Stratum-only,RMSE,-0.008487499410979213,,10,10,0.001953125
+S5 S2 + contamination,Fractional logit,Quantile–Categorical,Stratum-only,RMSE_true,-0.01221708552419699,,10,10,0.001953125
+S5 S2 + contamination,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE,-0.005237807371580376,,7,10,0.02734375
+S5 S2 + contamination,kNN,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,-0.006722666113465152,,8,10,0.013671875
+S5 S2 + contamination,kNN,Quantile,Mean/SD,RMSE,-0.006673796339734769,,10,10,0.001953125
+S5 S2 + contamination,kNN,Quantile,Mean/SD,RMSE_true,-0.008051908416016022,,9,10,0.00390625
+S5 S2 + contamination,kNN,Quantile–Categorical,Stratum-only,RMSE,0.013338486617412654,,0,10,0.001953125
+S5 S2 + contamination,kNN,Quantile–Categorical,Stratum-only,RMSE_true,0.017444668408297923,,0,10,0.001953125
+S5 S2 + contamination,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0023423106781979702,,2,10,0.01953125
+S5 S2 + contamination,GP,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0034829211094070745,,1,10,0.00390625
+S5 S2 + contamination,GP,Quantile,Mean/SD,RMSE,0.0031084268526993795,,0,10,0.001953125
+S5 S2 + contamination,GP,Quantile,Mean/SD,RMSE_true,0.0042215376309921535,,0,10,0.001953125
+S5 S2 + contamination,GP,Quantile–Categorical,Stratum-only,RMSE,-0.0036274671327605076,,9,10,0.009765625
+S5 S2 + contamination,GP,Quantile–Categorical,Stratum-only,RMSE_true,-0.004939269820896056,,10,10,0.001953125
+S5 S2 + contamination,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0008980932009395398,,5,10,0.375
+S5 S2 + contamination,RF,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0007323266577432305,,4,10,0.556640625
+S5 S2 + contamination,RF,Quantile,Mean/SD,RMSE,0.0017925593650170422,,3,10,0.064453125
+S5 S2 + contamination,RF,Quantile,Mean/SD,RMSE_true,0.0017328092524651222,,4,10,0.232421875
+S5 S2 + contamination,RF,Quantile–Categorical,Stratum-only,RMSE,0.01821156206910577,,0,10,0.001953125
+S5 S2 + contamination,RF,Quantile–Categorical,Stratum-only,RMSE_true,0.025084733336049526,,0,10,0.001953125
+S5 S2 + contamination,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.002368302954870985,,1,10,0.00390625
+S5 S2 + contamination,Extra Trees,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0020924186774383484,,1,10,0.005859375
+S5 S2 + contamination,Extra Trees,Quantile,Mean/SD,RMSE,0.001184361795996567,,4,10,0.232421875
+S5 S2 + contamination,Extra Trees,Quantile,Mean/SD,RMSE_true,0.0003274746219340353,,4,10,0.4921875
+S5 S2 + contamination,Extra Trees,Quantile–Categorical,Stratum-only,RMSE,-0.0005644939076119432,,4,10,0.556640625
+S5 S2 + contamination,Extra Trees,Quantile–Categorical,Stratum-only,RMSE_true,-0.001473186812133267,,7,10,0.193359375
+S5 S2 + contamination,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE,0.0018706532178668091,,4,10,0.275390625
+S5 S2 + contamination,GBM,Quantile–Categorical,Mean/SD–Categorical,RMSE_true,0.0016390594075839967,,3,10,0.193359375
+S5 S2 + contamination,GBM,Quantile,Mean/SD,RMSE,0.0031227381249346016,,2,10,0.013671875
+S5 S2 + contamination,GBM,Quantile,Mean/SD,RMSE_true,0.0026690109424386014,,2,10,0.009765625
+S5 S2 + contamination,GBM,Quantile–Categorical,Stratum-only,RMSE,0.007418287652603386,,2,10,0.009765625
+S5 S2 + contamination,GBM,Quantile–Categorical,Stratum-only,RMSE_true,0.010923305566975575,,0,10,0.001953125
