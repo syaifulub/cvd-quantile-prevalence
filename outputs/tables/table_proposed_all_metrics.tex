@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{All metrics for the Quantile--Categorical representation across learners.}\label{tab:table_proposed_all_metrics}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lllllllllll}
+\toprule
+Representation & Learner & RMSE & MAE & R2 & WRMSE & WMAE & MAAPE & RMSE\_exc & rho\_RMSE & cal\_slope \\
+\midrule
+Quantile--Categorical & Ridge & 0.0598 $\pm$ 0.0016 & 0.0444 $\pm$ 0.0012 & 0.826 $\pm$ 0.009 & 0.0400 $\pm$ 0.0017 & 0.0313 $\pm$ 0.0017 & 0.0905 $\pm$ 0.0027 & 0.0318 $\pm$ 0.0031 & 0.535 $\pm$ 0.076 & 1.027 $\pm$ 0.009 \\
+Quantile--Categorical & Fractional logit & 0.0585 $\pm$ 0.0017 & 0.0440 $\pm$ 0.0012 & 0.833 $\pm$ 0.009 & 0.0398 $\pm$ 0.0016 & 0.0313 $\pm$ 0.0016 & 0.0899 $\pm$ 0.0027 & 0.0293 $\pm$ 0.0034 & 0.600 $\pm$ 0.088 & 1.030 $\pm$ 0.009 \\
+Quantile--Categorical & kNN & 0.0670 $\pm$ 0.0011 & 0.0530 $\pm$ 0.0011 & 0.781 $\pm$ 0.007 & 0.0585 $\pm$ 0.0035 & 0.0478 $\pm$ 0.0026 & 0.1084 $\pm$ 0.0026 & 0.0440 $\pm$ 0.0016 & 0.418 $\pm$ 0.071 & 0.974 $\pm$ 0.032 \\
+Quantile--Categorical & GP & 0.0548 $\pm$ 0.0016 & 0.0419 $\pm$ 0.0011 & 0.853 $\pm$ 0.008 & 0.0358 $\pm$ 0.0013 & 0.0287 $\pm$ 0.0016 & 0.0841 $\pm$ 0.0026 & 0.0210 $\pm$ 0.0044 & 0.772 $\pm$ 0.188 & 0.990 $\pm$ 0.008 \\
+Quantile--Categorical & RF & 0.0614 $\pm$ 0.0016 & 0.0458 $\pm$ 0.0011 & 0.816 $\pm$ 0.010 & 0.0404 $\pm$ 0.0020 & 0.0313 $\pm$ 0.0027 & 0.0913 $\pm$ 0.0026 & 0.0347 $\pm$ 0.0028 & 0.409 $\pm$ 0.119 & 1.002 $\pm$ 0.019 \\
+Quantile--Categorical & Extra Trees & 0.0608 $\pm$ 0.0021 & 0.0458 $\pm$ 0.0019 & 0.819 $\pm$ 0.012 & 0.0392 $\pm$ 0.0022 & 0.0304 $\pm$ 0.0023 & 0.0910 $\pm$ 0.0043 & 0.0338 $\pm$ 0.0037 & 0.509 $\pm$ 0.102 & 0.982 $\pm$ 0.013 \\
+Quantile--Categorical & GBM & 0.0604 $\pm$ 0.0023 & 0.0436 $\pm$ 0.0011 & 0.822 $\pm$ 0.013 & 0.0370 $\pm$ 0.0014 & 0.0282 $\pm$ 0.0016 & 0.0863 $\pm$ 0.0025 & 0.0329 $\pm$ 0.0044 & 0.446 $\pm$ 0.174 & 0.983 $\pm$ 0.014 \\
+\botrule
+\end{tabular*}
+\end{table}

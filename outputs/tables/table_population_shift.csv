@@ -1,0 +1,19 @@
+scheme,rep,Ridge,Fractional logit,kNN,GP,RF,Extra Trees,GBM
+leave-one-gender-out,Stratum-only,0.0788,0.0786,0.0956,0.0839,0.0847,0.0912,0.0905
+leave-one-gender-out,Mean/SD–Categorical,0.1341,0.1217,0.122,0.1114,0.0799,0.0732,0.0758
+leave-one-gender-out,Moment–Categorical,0.169,0.1472,0.1271,0.1056,0.0778,0.0716,0.0738
+leave-one-gender-out,Quantile,0.1044,0.0953,0.1255,0.1275,0.0834,0.0788,0.0894
+leave-one-gender-out,Quantile–Categorical,0.0831,0.0738,0.1318,0.1291,0.074,0.0752,0.0854
+leave-one-gender-out,Kernel mean embedding,0.1776,0.1628,0.0778,0.1283,0.0912,0.0905,0.1166
+leave-one-smoking-status-out,Stratum-only,0.0814,0.0821,0.1055,0.0763,0.0837,0.0865,0.0844
+leave-one-smoking-status-out,Mean/SD–Categorical,0.0763,0.0761,0.1199,0.0839,0.0957,0.0833,0.0889
+leave-one-smoking-status-out,Moment–Categorical,0.0809,0.0789,0.1187,0.1051,0.0986,0.0866,0.1016
+leave-one-smoking-status-out,Quantile,0.0791,0.0772,0.1081,0.0786,0.0852,0.0878,0.0793
+leave-one-smoking-status-out,Quantile–Categorical,0.0928,0.0807,0.1111,0.0742,0.0833,0.0873,0.0806
+leave-one-smoking-status-out,Kernel mean embedding,0.0885,0.081,0.1122,0.1029,0.088,0.0876,0.0935
+leave-one-glucose-level-out,Stratum-only,0.1111,0.1084,0.1266,0.1265,0.1127,0.1169,0.1266
+leave-one-glucose-level-out,Mean/SD–Categorical,0.0867,0.0798,0.1144,0.0881,0.086,0.0845,0.0855
+leave-one-glucose-level-out,Moment–Categorical,0.0877,0.083,0.1089,0.092,0.0862,0.0843,0.0824
+leave-one-glucose-level-out,Quantile,0.0759,0.0721,0.0932,0.079,0.0905,0.0848,0.0879
+leave-one-glucose-level-out,Quantile–Categorical,0.1095,0.0807,0.0948,0.0831,0.0923,0.085,0.0898
+leave-one-glucose-level-out,Kernel mean embedding,0.1023,0.0867,0.1045,0.0835,0.0958,0.0936,0.1023

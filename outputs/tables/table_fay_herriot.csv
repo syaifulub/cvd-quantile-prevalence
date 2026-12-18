@@ -1,0 +1,6 @@
+Covariates,Features,RMSE,R2,WRMSE,rho,sigma2_u
+Stratum-only,5,0.0730 ± 0.0007,0.740,0.0437,0.00,0.00116
+Area means (FH canonical),14,0.0645 ± 0.0012,0.797,0.0388,0.33,0.00054
+Mean/SD–Categorical,20,0.0649 ± 0.0014,0.794,0.0391,0.31,0.00049
+Quantile,23,0.0609 ± 0.0014,0.819,0.0410,0.49,0.00040
+Quantile–Categorical,26,0.0622 ± 0.0013,0.811,0.0408,0.43,0.00035

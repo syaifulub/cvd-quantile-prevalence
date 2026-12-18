@@ -1,0 +1,43 @@
+setting,learner,contrast,median_diff,wins,p
+standard filter,Ridge,Median/IQR − Mean/SD,0.00029241866895802007,3,0.232421875
+standard filter,Ridge,Quantile − Median/IQR,-0.004566631970212183,10,0.001953125
+standard filter,Ridge,Quantile − Mean/SD,-0.004219433147105132,10,0.001953125
+standard filter,Fractional logit,Median/IQR − Mean/SD,-0.0004566756774818173,6,0.4921875
+standard filter,Fractional logit,Quantile − Median/IQR,-0.0042161952037772545,10,0.001953125
+standard filter,Fractional logit,Quantile − Mean/SD,-0.004707309290633534,10,0.001953125
+standard filter,kNN,Median/IQR − Mean/SD,-0.0012580147636725297,9,0.00390625
+standard filter,kNN,Quantile − Median/IQR,-0.003313788164699856,10,0.001953125
+standard filter,kNN,Quantile − Mean/SD,-0.005448949377283983,10,0.001953125
+standard filter,GP,Median/IQR − Mean/SD,-0.004080623675310601,10,0.001953125
+standard filter,GP,Quantile − Median/IQR,-0.0014275124634177405,8,0.009765625
+standard filter,GP,Quantile − Mean/SD,-0.0060678383019788715,10,0.001953125
+standard filter,RF,Median/IQR − Mean/SD,1.2173681144964088e-05,5,0.625
+standard filter,RF,Quantile − Median/IQR,-0.0038351055826231183,10,0.001953125
+standard filter,RF,Quantile − Mean/SD,-0.003833020748780728,10,0.001953125
+standard filter,Extra Trees,Median/IQR − Mean/SD,-0.0007459496171635764,7,0.02734375
+standard filter,Extra Trees,Quantile − Median/IQR,-0.0005299234496961708,9,0.02734375
+standard filter,Extra Trees,Quantile − Mean/SD,-0.002774584529839235,8,0.013671875
+standard filter,GBM,Median/IQR − Mean/SD,-0.0053055628624578376,10,0.001953125
+standard filter,GBM,Quantile − Median/IQR,-0.001566670741190955,8,0.01953125
+standard filter,GBM,Quantile − Mean/SD,-0.007619230211293543,10,0.001953125
+strict filter,Ridge,Median/IQR − Mean/SD,-0.002361614191823496,8,0.009765625
+strict filter,Ridge,Quantile − Median/IQR,-0.0029739112776681273,10,0.001953125
+strict filter,Ridge,Quantile − Mean/SD,-0.005104102673999508,10,0.001953125
+strict filter,Fractional logit,Median/IQR − Mean/SD,-0.002835520880533262,10,0.001953125
+strict filter,Fractional logit,Quantile − Median/IQR,-0.003119723149917094,10,0.001953125
+strict filter,Fractional logit,Quantile − Mean/SD,-0.00573040811859837,10,0.001953125
+strict filter,kNN,Median/IQR − Mean/SD,-0.00020240356015794464,6,0.625
+strict filter,kNN,Quantile − Median/IQR,-0.005402198509472843,10,0.001953125
+strict filter,kNN,Quantile − Mean/SD,-0.005189907406010413,10,0.001953125
+strict filter,GP,Median/IQR − Mean/SD,-0.005170736266430245,10,0.001953125
+strict filter,GP,Quantile − Median/IQR,-0.0017766719406787437,10,0.001953125
+strict filter,GP,Quantile − Mean/SD,-0.007019957527637562,10,0.001953125
+strict filter,RF,Median/IQR − Mean/SD,-0.0035350820496345345,10,0.001953125
+strict filter,RF,Quantile − Median/IQR,-0.0033334157297704274,10,0.001953125
+strict filter,RF,Quantile − Mean/SD,-0.006448258937987169,10,0.001953125
+strict filter,Extra Trees,Median/IQR − Mean/SD,-0.004209119176756353,10,0.001953125
+strict filter,Extra Trees,Quantile − Median/IQR,0.0017159555248424524,2,0.048828125
+strict filter,Extra Trees,Quantile − Mean/SD,-0.0019479793436985166,10,0.001953125
+strict filter,GBM,Median/IQR − Mean/SD,-0.011154127279543347,10,0.001953125
+strict filter,GBM,Quantile − Median/IQR,-0.0015137076133669054,8,0.037109375
+strict filter,GBM,Quantile − Mean/SD,-0.012981518423266149,10,0.001953125

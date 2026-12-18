@@ -1,0 +1,36 @@
+\begin{table}[t]
+\caption{Sensitivity analyses: mean RMSE by setting, representation, and learner (case weights apply to ridge, fractional logit, RF, Extra Trees, and GBM; age-blocked CV has one partition).}\label{tab:table_sensitivity_rmse}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llllllllll}
+\toprule
+setting & G & rep & Ridge & Fractional logit & kNN & GP & RF & Extra Trees & GBM \\
+\midrule
+main (reference) & 177 & Mean/SD--Categorical & 0.0641 & 0.0636 & 0.0746 & 0.0626 & 0.0651 & 0.0625 & 0.0661 \\
+main (reference) & 177 & Quantile--Categorical & 0.0598 & 0.0585 & 0.067 & 0.0548 & 0.0614 & 0.0608 & 0.0604 \\
+main (reference) & 177 & Stratum-only & 0.0723 & 0.0721 & 0.0825 & 0.0657 & 0.07 & 0.0736 & 0.0693 \\
+quantiles 5 (Q10--Q90) & 177 & Mean/SD--Categorical & 0.0641 & 0.0636 & 0.0746 & 0.0626 & 0.0651 & 0.0625 & 0.0661 \\
+quantiles 5 (Q10--Q90) & 177 & Quantile--Categorical & 0.0614 & 0.0593 & 0.0641 & 0.0555 & 0.0615 & 0.0621 & 0.0612 \\
+quantiles 5 (Q10--Q90) & 177 & Stratum-only & 0.0723 & 0.0721 & 0.0825 & 0.0657 & 0.07 & 0.0736 & 0.0693 \\
+quantiles 9 (deciles) & 177 & Mean/SD--Categorical & 0.0641 & 0.0636 & 0.0746 & 0.0626 & 0.0651 & 0.0625 & 0.0661 \\
+quantiles 9 (deciles) & 177 & Quantile--Categorical & 0.0682 & 0.0641 & 0.064 & 0.0598 & 0.0637 & 0.063 & 0.0648 \\
+quantiles 9 (deciles) & 177 & Stratum-only & 0.0723 & 0.0721 & 0.0825 & 0.0657 & 0.07 & 0.0736 & 0.0693 \\
+n\_min = 20 & 200 & Mean/SD--Categorical & 0.0698 & 0.0682 & 0.0755 & 0.0652 & 0.0667 & 0.0647 & 0.0682 \\
+n\_min = 20 & 200 & Quantile--Categorical & 0.0638 & 0.0626 & 0.0691 & 0.0593 & 0.0641 & 0.0635 & 0.0637 \\
+n\_min = 20 & 200 & Stratum-only & 0.0757 & 0.0757 & 0.0813 & 0.0685 & 0.0721 & 0.0766 & 0.0702 \\
+n\_min = 50 & 141 & Mean/SD--Categorical & 0.0564 & 0.056 & 0.0715 & 0.0539 & 0.054 & 0.0485 & 0.0512 \\
+n\_min = 50 & 141 & Quantile--Categorical & 0.0505 & 0.0504 & 0.0623 & 0.0499 & 0.0527 & 0.0524 & 0.051 \\
+n\_min = 50 & 141 & Stratum-only & 0.0558 & 0.0561 & 0.0746 & 0.0531 & 0.0526 & 0.0537 & 0.0512 \\
+age bin 5 years & 89 & Mean/SD--Categorical & 0.0529 & 0.0502 & 0.0735 & 0.0483 & 0.0591 & 0.0549 & 0.054 \\
+age bin 5 years & 89 & Quantile--Categorical & 0.0495 & 0.0477 & 0.0637 & 0.0447 & 0.0547 & 0.0527 & 0.0553 \\
+age bin 5 years & 89 & Stratum-only & 0.0579 & 0.0581 & 0.0871 & 0.0492 & 0.0557 & 0.0637 & 0.0507 \\
+case weight sqrt(n) & 177 & Mean/SD--Categorical & 0.0639 & 0.0636 & 0.0746 & 0.0626 & 0.0648 & 0.0625 & 0.0645 \\
+case weight sqrt(n) & 177 & Quantile--Categorical & 0.0603 & 0.0597 & 0.067 & 0.0548 & 0.0611 & 0.0622 & 0.0597 \\
+case weight sqrt(n) & 177 & Stratum-only & 0.0729 & 0.0726 & 0.0825 & 0.0657 & 0.0705 & 0.0745 & 0.0648 \\
+case weight n & 177 & Mean/SD--Categorical & 0.0658 & 0.0648 & 0.0746 & 0.0626 & 0.0645 & 0.0623 & 0.0642 \\
+case weight n & 177 & Quantile--Categorical & 0.064 & 0.0636 & 0.067 & 0.0548 & 0.0621 & 0.0624 & 0.0581 \\
+case weight n & 177 & Stratum-only & 0.0749 & 0.0745 & 0.0825 & 0.0657 & 0.0697 & 0.073 & 0.063 \\
+age-blocked CV & 177 & Mean/SD--Categorical & 0.0764 & 0.0777 & 0.0913 & 0.0801 & 0.0801 & 0.0765 & 0.0761 \\
+age-blocked CV & 177 & Quantile--Categorical & 0.065 & 0.0646 & 0.0846 & 0.0608 & 0.0767 & 0.0676 & 0.0714 \\
+age-blocked CV & 177 & Stratum-only & 0.0777 & 0.078 & 0.0937 & 0.0785 & 0.0924 & 0.0838 & 0.0881 \\
+\botrule
+\end{tabular*}
+\end{table}

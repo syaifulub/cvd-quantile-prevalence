@@ -1,0 +1,9 @@
+rep,Ridge,Fractional logit,kNN,GP,RF,Extra Trees,GBM,mean rank
+Quantile,1.0,1.0,1.0,2.0,2.0,1.0,1.0,1.29
+Quantile–Categorical,2.0,2.0,3.0,1.0,1.0,2.0,2.0,1.86
+Kernel mean embedding,3.0,3.0,2.0,3.0,6.0,5.0,3.0,3.57
+Mean/SD,4.0,4.0,4.0,5.0,4.0,7.0,6.0,4.86
+Mean/SD–Categorical,5.0,5.0,7.0,7.0,3.0,3.0,7.0,5.29
+Moment,6.0,6.0,5.0,4.0,7.0,6.0,4.0,5.43
+Moment–Categorical,7.0,7.0,6.0,6.0,5.0,4.0,5.0,5.71
+Stratum-only,8.0,8.0,8.0,8.0,8.0,8.0,8.0,8.0

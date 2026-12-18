@@ -1,0 +1,12 @@
+rep,learner,small (n 30–70),medium (n 73–271),large (n 275–3338)
+Stratum-only,GP,0.0934,0.0522,0.0389
+Mean/SD,GP,0.0855,0.0543,0.0304
+Mean/SD–Categorical,GP,0.0877,0.0558,0.0305
+Moment,GP,0.086,0.0535,0.0301
+Moment–Categorical,GP,0.0873,0.0553,0.0301
+Quantile,GP,0.0749,0.0473,0.0342
+Quantile–Categorical,GP,0.0749,0.0474,0.034
+Kernel mean embedding,GP,0.0861,0.0513,0.0293
+Weighted mean,Reference,0.1471,0.1598,0.1383
+Individual LR,Reference,0.0857,0.0544,0.0311
+Individual GB,Reference,0.0786,0.0379,0.0267

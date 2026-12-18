@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{Learners and their fixed (untuned) specifications.}\label{tab:learner_specification}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}ll}
+\toprule
+Learner & Fixed specification \\
+\midrule
+Ridge & Linear, L2 penalty α = 1.0, standardized features \\
+Fractional logit & Quasi-binomial logistic, L2 penalty C = 1.0, standardized features \\
+kNN & k = 5, uniform weights, Euclidean, standardized features \\
+GP & Constant × RBF + White kernel, ML-II fitted, normalize\_y, standardized features \\
+RF & scikit-learn defaults: 100 trees, max\_features = 1.0, unrestricted depth, bootstrap \\
+Extra Trees & scikit-learn defaults: 100 trees, max\_features = 1.0, unrestricted depth \\
+GBM & scikit-learn defaults: 100 trees, depth 3, learning rate 0.1, squared loss \\
+\botrule
+\end{tabular*}
+\end{table}

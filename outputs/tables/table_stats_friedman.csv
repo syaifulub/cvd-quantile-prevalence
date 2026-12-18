@@ -1,0 +1,17 @@
+Test,p
+Representations | Ridge | RMSE,<0.001
+Representations | Ridge | WRMSE,<0.001
+Representations | Fractional logit | RMSE,<0.001
+Representations | Fractional logit | WRMSE,<0.001
+Representations | kNN | RMSE,<0.001
+Representations | kNN | WRMSE,<0.001
+Representations | GP | RMSE,<0.001
+Representations | GP | WRMSE,<0.001
+Representations | RF | RMSE,<0.001
+Representations | RF | WRMSE,<0.001
+Representations | Extra Trees | RMSE,<0.001
+Representations | Extra Trees | WRMSE,<0.001
+Representations | GBM | RMSE,<0.001
+Representations | GBM | WRMSE,0.002
+Learners | Quantile–Categorical | RMSE,<0.001
+Learners | Quantile–Categorical | WRMSE,<0.001

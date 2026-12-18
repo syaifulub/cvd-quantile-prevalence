@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Stratum-level RMSE (mean $\pm$ SD over 10 repetitions). Noise floor 0.0505.}\label{tab:table_rmse_grid}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llllllll}
+\toprule
+Representation & Ridge & Fractional logit & kNN & GP & RF & Extra Trees & GBM \\
+\midrule
+Stratum-only & 0.0723 $\pm$ 0.0009 & 0.0721 $\pm$ 0.0009 & 0.0825 $\pm$ 0.0025 & 0.0657 $\pm$ 0.0012 & 0.0700 $\pm$ 0.0015 & 0.0736 $\pm$ 0.0022 & 0.0693 $\pm$ 0.0018 \\
+Mean/SD & 0.0629 $\pm$ 0.0017 & 0.0627 $\pm$ 0.0015 & 0.0706 $\pm$ 0.0018 & 0.0611 $\pm$ 0.0019 & 0.0653 $\pm$ 0.0015 & 0.0633 $\pm$ 0.0026 & 0.0659 $\pm$ 0.0021 \\
+Mean/SD--Categorical & 0.0641 $\pm$ 0.0019 & 0.0636 $\pm$ 0.0018 & 0.0746 $\pm$ 0.0023 & 0.0626 $\pm$ 0.0020 & 0.0651 $\pm$ 0.0019 & 0.0625 $\pm$ 0.0016 & 0.0661 $\pm$ 0.0020 \\
+Moment & 0.0642 $\pm$ 0.0016 & 0.0639 $\pm$ 0.0015 & 0.0711 $\pm$ 0.0019 & 0.0610 $\pm$ 0.0017 & 0.0665 $\pm$ 0.0017 & 0.0630 $\pm$ 0.0018 & 0.0639 $\pm$ 0.0023 \\
+Moment--Categorical & 0.0656 $\pm$ 0.0019 & 0.0648 $\pm$ 0.0017 & 0.0743 $\pm$ 0.0021 & 0.0622 $\pm$ 0.0018 & 0.0658 $\pm$ 0.0016 & 0.0628 $\pm$ 0.0015 & 0.0650 $\pm$ 0.0024 \\
+Quantile & 0.0586 $\pm$ 0.0015 & 0.0579 $\pm$ 0.0015 & 0.0654 $\pm$ 0.0017 & 0.0549 $\pm$ 0.0016 & 0.0616 $\pm$ 0.0010 & 0.0608 $\pm$ 0.0022 & 0.0590 $\pm$ 0.0016 \\
+Quantile--Categorical & 0.0598 $\pm$ 0.0016 & 0.0585 $\pm$ 0.0017 & 0.0670 $\pm$ 0.0011 & 0.0548 $\pm$ 0.0016 & 0.0614 $\pm$ 0.0016 & 0.0608 $\pm$ 0.0021 & 0.0604 $\pm$ 0.0023 \\
+Kernel mean embedding & 0.0626 $\pm$ 0.0027 & 0.0604 $\pm$ 0.0025 & 0.0662 $\pm$ 0.0019 & 0.0603 $\pm$ 0.0031 & 0.0663 $\pm$ 0.0017 & 0.0630 $\pm$ 0.0015 & 0.0636 $\pm$ 0.0021 \\
+\botrule
+\end{tabular*}
+\end{table}

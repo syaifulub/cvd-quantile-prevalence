@@ -1,0 +1,9 @@
+Representation,Features
+Stratum-only,5
+Mean/SD,17
+Mean/SD–Categorical,20
+Moment,23
+Moment–Categorical,26
+Quantile,23
+Quantile–Categorical,26
+Kernel mean embedding,105

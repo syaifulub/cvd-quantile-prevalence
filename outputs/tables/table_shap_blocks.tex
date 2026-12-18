@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Mean |SHAP| per block for Quantile--Categorical (out-of-fold, 3 repetitions). Spearman correlation with block permutation importance: GP 0.93, RF 0.94, GP vs RF (SHAP) 0.55.}\label{tab:table_shap_blocks}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llll}
+\toprule
+player & block type & GP & RF \\
+\midrule
+ap\_hi & quantiles & 0.0495 & 0.0457 \\
+age\_y & quantiles & 0.0367 & 0.0435 \\
+active & stratum & 0.0188 & 0.0023 \\
+age\_bin & stratum & 0.0143 & 0.0012 \\
+alco & composition & 0.0127 & 0.0068 \\
+gluc & stratum & 0.0109 & 0.002 \\
+ap\_lo & quantiles & 0.009 & 0.0018 \\
+bmi & quantiles & 0.0078 & 0.0188 \\
+smoke & stratum & 0.0063 & 0.0006 \\
+weight & quantiles & 0.0063 & 0.0031 \\
+cholesterol & composition & 0.0049 & 0.0056 \\
+height & quantiles & 0.0033 & 0.0017 \\
+gender & stratum & 0.0033 & 0.0001 \\
+\botrule
+\end{tabular*}
+\end{table}

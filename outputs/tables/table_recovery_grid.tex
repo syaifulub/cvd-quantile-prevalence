@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{Aggregation-loss recovery ratio $\rho$ (RMSE scale) relative to Stratum-only of the same learner and to Individual GB.}\label{tab:table_recovery_grid}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llllllll}
+\toprule
+Representation & Ridge & Fractional logit & kNN & GP & RF & Extra Trees & GBM \\
+\midrule
+Stratum-only & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.000 $\pm$ 0.000 \\
+Mean/SD & 0.388 $\pm$ 0.076 & 0.394 $\pm$ 0.072 & 0.313 $\pm$ 0.057 & 0.291 $\pm$ 0.126 & 0.211 $\pm$ 0.078 & 0.396 $\pm$ 0.087 & 0.159 $\pm$ 0.136 \\
+Mean/SD--Categorical & 0.331 $\pm$ 0.079 & 0.352 $\pm$ 0.077 & 0.200 $\pm$ 0.070 & 0.196 $\pm$ 0.114 & 0.223 $\pm$ 0.093 & 0.430 $\pm$ 0.069 & 0.150 $\pm$ 0.129 \\
+Moment & 0.329 $\pm$ 0.075 & 0.341 $\pm$ 0.077 & 0.296 $\pm$ 0.057 & 0.294 $\pm$ 0.142 & 0.160 $\pm$ 0.098 & 0.408 $\pm$ 0.056 & 0.258 $\pm$ 0.144 \\
+Moment--Categorical & 0.268 $\pm$ 0.077 & 0.298 $\pm$ 0.075 & 0.210 $\pm$ 0.067 & 0.218 $\pm$ 0.134 & 0.190 $\pm$ 0.099 & 0.414 $\pm$ 0.065 & 0.203 $\pm$ 0.133 \\
+Quantile & 0.598 $\pm$ 0.081 & 0.633 $\pm$ 0.086 & 0.468 $\pm$ 0.083 & 0.772 $\pm$ 0.185 & 0.395 $\pm$ 0.098 & 0.513 $\pm$ 0.103 & 0.520 $\pm$ 0.124 \\
+Quantile--Categorical & 0.535 $\pm$ 0.076 & 0.600 $\pm$ 0.088 & 0.418 $\pm$ 0.071 & 0.772 $\pm$ 0.188 & 0.409 $\pm$ 0.119 & 0.509 $\pm$ 0.102 & 0.446 $\pm$ 0.174 \\
+Kernel mean embedding & 0.399 $\pm$ 0.118 & 0.505 $\pm$ 0.134 & 0.443 $\pm$ 0.050 & 0.333 $\pm$ 0.144 & 0.165 $\pm$ 0.073 & 0.407 $\pm$ 0.065 & 0.268 $\pm$ 0.101 \\
+\botrule
+\end{tabular*}
+\end{table}

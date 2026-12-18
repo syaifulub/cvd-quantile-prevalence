@@ -1,0 +1,17 @@
+\begin{table}[t]
+\caption{R² (mean $\pm$ SD). Attainable maximum R² = 0.875.}\label{tab:table_r2_grid}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llllllll}
+\toprule
+Representation & Ridge & Fractional logit & kNN & GP & RF & Extra Trees & GBM \\
+\midrule
+Stratum-only & 0.745 $\pm$ 0.006 & 0.746 $\pm$ 0.006 & 0.667 $\pm$ 0.020 & 0.789 $\pm$ 0.008 & 0.760 $\pm$ 0.010 & 0.736 $\pm$ 0.016 & 0.765 $\pm$ 0.012 \\
+Mean/SD & 0.807 $\pm$ 0.010 & 0.808 $\pm$ 0.009 & 0.757 $\pm$ 0.012 & 0.818 $\pm$ 0.011 & 0.792 $\pm$ 0.010 & 0.804 $\pm$ 0.016 & 0.788 $\pm$ 0.014 \\
+Mean/SD--Categorical & 0.799 $\pm$ 0.012 & 0.802 $\pm$ 0.011 & 0.728 $\pm$ 0.017 & 0.809 $\pm$ 0.012 & 0.793 $\pm$ 0.012 & 0.809 $\pm$ 0.010 & 0.786 $\pm$ 0.013 \\
+Moment & 0.799 $\pm$ 0.010 & 0.801 $\pm$ 0.009 & 0.753 $\pm$ 0.013 & 0.818 $\pm$ 0.010 & 0.784 $\pm$ 0.011 & 0.806 $\pm$ 0.011 & 0.800 $\pm$ 0.015 \\
+Moment--Categorical & 0.790 $\pm$ 0.012 & 0.795 $\pm$ 0.011 & 0.730 $\pm$ 0.015 & 0.811 $\pm$ 0.011 & 0.788 $\pm$ 0.010 & 0.807 $\pm$ 0.009 & 0.793 $\pm$ 0.015 \\
+Quantile & 0.832 $\pm$ 0.008 & 0.836 $\pm$ 0.008 & 0.791 $\pm$ 0.011 & 0.853 $\pm$ 0.009 & 0.815 $\pm$ 0.006 & 0.820 $\pm$ 0.013 & 0.830 $\pm$ 0.009 \\
+Quantile--Categorical & 0.826 $\pm$ 0.009 & 0.833 $\pm$ 0.009 & 0.781 $\pm$ 0.007 & 0.853 $\pm$ 0.008 & 0.816 $\pm$ 0.010 & 0.819 $\pm$ 0.012 & 0.822 $\pm$ 0.013 \\
+Kernel mean embedding & 0.808 $\pm$ 0.016 & 0.822 $\pm$ 0.015 & 0.786 $\pm$ 0.012 & 0.822 $\pm$ 0.018 & 0.785 $\pm$ 0.011 & 0.806 $\pm$ 0.009 & 0.802 $\pm$ 0.013 \\
+\botrule
+\end{tabular*}
+\end{table}

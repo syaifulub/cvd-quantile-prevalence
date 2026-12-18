@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Block permutation importance for Quantile--Categorical: increase in outer-fold RMSE.}\label{tab:table_importance}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lllllllll}
+\toprule
+block & block type & Ridge & Fractional logit & kNN & GP & RF & Extra Trees & GBM \\
+\midrule
+ap\_hi & quantiles & 0.0507 & 0.0483 & 0.0108 & 0.0442 & 0.0396 & 0.042 & 0.0402 \\
+age\_y & quantiles & 0.014 & 0.0217 & 0.0254 & 0.0289 & 0.0406 & 0.0312 & 0.04 \\
+active & stratum & 0.0064 & 0.0059 & 0.0038 & 0.0059 & 0.0006 & 0.0035 & 0.003 \\
+age\_bin & stratum & 0.0138 & 0.0052 & 0.0043 & 0.0058 & 0.0001 & 0.0029 & 0.0001 \\
+alco & composition & 0.0029 & 0.0027 & 0.0005 & 0.0038 & 0.0033 & 0.001 & 0.0035 \\
+weight & quantiles & 0.0021 & 0.0007 & 0.0006 & 0.0029 & 0.0009 & 0.0004 & 0.0012 \\
+gluc & stratum & 0.0051 & 0.0022 & 0.0003 & 0.0028 & 0.0003 & 0.0022 & 0.0016 \\
+ap\_lo & quantiles & 0.0054 & 0.0048 & 0.0062 & 0.0024 & 0.0005 & 0.0016 & 0.0003 \\
+bmi & quantiles & 0.0038 & 0.0022 & 0.0042 & 0.0024 & 0.012 & 0.003 & 0.0103 \\
+cholesterol & composition & 0.0012 & 0.0005 & 0.0017 & 0.0009 & 0.0004 & 0.0003 & 0.0002 \\
+smoke & stratum & 0.0015 & 0.0012 & 0.0006 & 0.0009 & 0.0001 & 0.0015 & 0.0001 \\
+height & quantiles & 0.0059 & 0.0017 & 0.001 & 0.0002 & 0.0003 & -0.0 & 0.0003 \\
+gender & stratum & 0.0025 & 0.0004 & -0.0001 & -0.0001 & 0.0 & -0.0001 & 0.0 \\
+\botrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,15 @@
+setting,rep,Ridge,Fractional logit,kNN,GP,RF,Extra Trees,GBM,mean rank
+standard filter,Mean/SD,0.0629,0.0627,0.0706,0.0611,0.0653,0.0633,0.0659,4.5714
+standard filter,Mean/SD–Categorical,0.0641,0.0636,0.0746,0.0626,0.0651,0.0625,0.0661,5.2857
+standard filter,Median/IQR,0.0634,0.0623,0.0688,0.0563,0.0656,0.0618,0.0607,3.5714
+standard filter,Median/IQR–Categorical,0.0644,0.0629,0.0703,0.0569,0.0658,0.0612,0.0618,4.5714
+standard filter,Quantile,0.0586,0.0579,0.0654,0.0549,0.0616,0.0608,0.059,1.2857
+standard filter,Quantile–Categorical,0.0598,0.0585,0.067,0.0548,0.0614,0.0608,0.0604,1.7143
+standard filter,Stratum-only,0.0723,0.0721,0.0825,0.0657,0.07,0.0736,0.0693,7.0
+strict filter,Mean/SD,0.0644,0.0641,0.071,0.0625,0.0682,0.0645,0.0699,5.4286
+strict filter,Mean/SD–Categorical,0.0655,0.0648,0.0747,0.0637,0.0672,0.0645,0.0689,5.5714
+strict filter,Median/IQR,0.0623,0.0614,0.0709,0.0571,0.0648,0.0604,0.0591,3.0
+strict filter,Median/IQR–Categorical,0.0633,0.0621,0.0726,0.0579,0.0646,0.0601,0.0605,3.5714
+strict filter,Quantile,0.0591,0.0582,0.066,0.0553,0.0613,0.062,0.0578,1.5714
+strict filter,Quantile–Categorical,0.0601,0.0586,0.0679,0.0553,0.061,0.0615,0.0587,2.0
+strict filter,Stratum-only,0.0718,0.0717,0.0819,0.0657,0.0702,0.0744,0.0695,6.8571
